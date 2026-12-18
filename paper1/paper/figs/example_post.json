@@ -1,0 +1,67 @@
+{
+ "post": {
+  "text": "his mexico city apartment block was built only months ago. so why did it collapse so\u00e2 easily? URL URL",
+  "text_original": "His Mexico City Apartment Block Was Built Only Months Ago. So Why Did It Collapse So\u00c2 Easily? https://t.co/QyzdVhqlkf https://t.co/ezeS6Dmzxg",
+  "keywords": [
+   "mexico",
+   "city",
+   "apartment",
+   "block",
+   "built",
+   "only",
+   "months",
+   "ago.",
+   "collapse",
+   "easily?"
+  ],
+  "id": "911623875565375488",
+  "disaster_type": "earthquake",
+  "event_name": "mexico_earthquake",
+  "source": "CrisisMMD",
+  "split": "train",
+  "original_split": "",
+  "label_text": "",
+  "label_image": "",
+  "has_image": true,
+  "image_path": "data\\raw\\CrisisMMD\\CrisisMMD_v2.0\\CrisisMMD_v2.0\\data_image\\mexico_earthquake\\23_9_2017\\911623875565375488_0.jpg",
+  "preprocessed": true,
+  "has_text": true
+ },
+ "probs": {
+  "main_fo": {
+   "earthquake": 1.0,
+   "flood": 1.31037623243499e-13,
+   "wildfire": 7.373315926730278e-15,
+   "hurricane": 3.241888907930951e-13,
+   "tornado": 5.2459651511303166e-15
+  },
+  "main_fs": {
+   "earthquake": 5.012946724392009e-10,
+   "flood": 3.541192450384756e-09,
+   "wildfire": 4.935591277899221e-06,
+   "hurricane": 0.9999951124191284,
+   "tornado": 6.930533924531801e-11
+  },
+  "main_to": {
+   "earthquake": 1.0,
+   "flood": 3.106212796743016e-14,
+   "wildfire": 5.40627566551885e-16,
+   "hurricane": 1.0875756675451931e-13,
+   "tornado": 4.826460411888611e-12
+  },
+  "loeo_fs": {
+   "earthquake": 4.090059454314732e-12,
+   "flood": 2.2644995687631786e-12,
+   "wildfire": 2.878518950977238e-11,
+   "hurricane": 1.0,
+   "tornado": 1.18530720144333e-15
+  },
+  "loeo_fo": {
+   "earthquake": 1.3046184095089986e-16,
+   "flood": 3.4218415827355544e-15,
+   "wildfire": 7.713427119249161e-12,
+   "hurricane": 1.0,
+   "tornado": 5.6706286388897665e-19
+  }
+ }
+}

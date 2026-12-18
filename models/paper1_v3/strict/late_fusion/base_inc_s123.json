@@ -1,0 +1,397 @@
+{
+  "config": "paper1/config/_runs_v3/base_inc_s123.yaml",
+  "img_ckpt": "models/domain/efficientnet_b0_incidents1m_clean5.full.pt",
+  "n": 5726,
+  "n_with_image": 3601,
+  "n_image_loaded": 3589,
+  "rules": "mean=0.5/0.5, product; no-image posts use text; fixed a priori",
+  "image_only_on_image_posts": {
+    "accuracy": 0.2717,
+    "f1_macro": 0.2014,
+    "pred_counts": {
+      "earthquake": 998,
+      "flood": 953,
+      "wildfire": 672,
+      "hurricane": 701,
+      "tornado": 265
+    },
+    "class_names": [
+      "earthquake",
+      "flood",
+      "wildfire",
+      "hurricane",
+      "tornado"
+    ],
+    "confusion_matrix": [
+      [
+        175,
+        80,
+        64,
+        39,
+        27
+      ],
+      [
+        55,
+        63,
+        54,
+        32,
+        14
+      ],
+      [
+        57,
+        52,
+        144,
+        37,
+        10
+      ],
+      [
+        711,
+        758,
+        410,
+        593,
+        214
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "original": {
+    "text": {
+      "accuracy": 0.9445,
+      "f1_macro": 0.934,
+      "pred_counts": {
+        "earthquake": 1196,
+        "flood": 1214,
+        "wildfire": 303,
+        "hurricane": 2394,
+        "tornado": 619
+      },
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ],
+      "confusion_matrix": [
+        [
+          1141,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          1163,
+          0,
+          0,
+          9
+        ],
+        [
+          1,
+          3,
+          302,
+          0,
+          5
+        ],
+        [
+          51,
+          48,
+          1,
+          2393,
+          194
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          409
+        ]
+      ]
+    },
+    "late_mean": {
+      "accuracy": 0.9363,
+      "f1_macro": 0.9286,
+      "pred_counts": {
+        "earthquake": 1218,
+        "flood": 1262,
+        "wildfire": 318,
+        "hurricane": 2344,
+        "tornado": 584
+      },
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ],
+      "confusion_matrix": [
+        [
+          1141,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1164,
+          1,
+          0,
+          8
+        ],
+        [
+          1,
+          4,
+          304,
+          0,
+          2
+        ],
+        [
+          74,
+          94,
+          13,
+          2343,
+          163
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          409
+        ]
+      ]
+    },
+    "late_product": {
+      "accuracy": 0.9389,
+      "f1_macro": 0.9324,
+      "pred_counts": {
+        "earthquake": 1214,
+        "flood": 1256,
+        "wildfire": 303,
+        "hurricane": 2362,
+        "tornado": 591
+      },
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ],
+      "confusion_matrix": [
+        [
+          1141,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          1164,
+          0,
+          0,
+          8
+        ],
+        [
+          1,
+          2,
+          302,
+          1,
+          5
+        ],
+        [
+          69,
+          89,
+          1,
+          2360,
+          168
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          409
+        ]
+      ]
+    }
+  },
+  "stripped": {
+    "text": {
+      "accuracy": 0.3399,
+      "f1_macro": 0.3014,
+      "pred_counts": {
+        "earthquake": 2669,
+        "flood": 1278,
+        "wildfire": 69,
+        "hurricane": 217,
+        "tornado": 1493
+      },
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ],
+      "confusion_matrix": [
+        [
+          973,
+          75,
+          3,
+          7,
+          86
+        ],
+        [
+          506,
+          467,
+          0,
+          1,
+          201
+        ],
+        [
+          100,
+          59,
+          37,
+          11,
+          104
+        ],
+        [
+          1006,
+          623,
+          29,
+          198,
+          831
+        ],
+        [
+          84,
+          54,
+          0,
+          0,
+          271
+        ]
+      ]
+    },
+    "late_mean": {
+      "accuracy": 0.3617,
+      "f1_macro": 0.3507,
+      "pred_counts": {
+        "earthquake": 2632,
+        "flood": 1357,
+        "wildfire": 183,
+        "hurricane": 270,
+        "tornado": 1284
+      },
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ],
+      "confusion_matrix": [
+        [
+          983,
+          82,
+          8,
+          3,
+          68
+        ],
+        [
+          504,
+          470,
+          1,
+          0,
+          200
+        ],
+        [
+          93,
+          53,
+          91,
+          11,
+          63
+        ],
+        [
+          968,
+          698,
+          83,
+          256,
+          682
+        ],
+        [
+          84,
+          54,
+          0,
+          0,
+          271
+        ]
+      ]
+    },
+    "late_product": {
+      "accuracy": 0.3596,
+      "f1_macro": 0.3521,
+      "pred_counts": {
+        "earthquake": 2674,
+        "flood": 1447,
+        "wildfire": 124,
+        "hurricane": 270,
+        "tornado": 1211
+      },
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ],
+      "confusion_matrix": [
+        [
+          980,
+          90,
+          6,
+          5,
+          63
+        ],
+        [
+          505,
+          470,
+          0,
+          2,
+          198
+        ],
+        [
+          99,
+          55,
+          83,
+          8,
+          66
+        ],
+        [
+          1006,
+          778,
+          35,
+          255,
+          613
+        ],
+        [
+          84,
+          54,
+          0,
+          0,
+          271
+        ]
+      ]
+    }
+  }
+}

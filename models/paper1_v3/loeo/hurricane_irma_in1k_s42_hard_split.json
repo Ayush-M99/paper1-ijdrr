@@ -1,0 +1,544 @@
+{
+  "config": {
+    "disaster_tokens_stripped": [
+      "earthquake",
+      "earthquakes",
+      "quake",
+      "quakes",
+      "tremor",
+      "tremors",
+      "seismic",
+      "aftershock",
+      "aftershocks",
+      "flood",
+      "flooding",
+      "flooded",
+      "floods",
+      "inundation",
+      "floodwater",
+      "floodwaters",
+      "wildfire",
+      "wildfires",
+      "bushfire",
+      "bushfires",
+      "forest fire",
+      "forest fires",
+      "brush fire",
+      "brush fires",
+      "hurricane",
+      "hurricanes",
+      "cyclone",
+      "cyclones",
+      "typhoon",
+      "typhoons",
+      "tropical storm",
+      "tropical storms",
+      "tornado",
+      "tornadoes",
+      "twister",
+      "twisters",
+      "funnel cloud",
+      "funnel clouds",
+      "supercell",
+      "supercells"
+    ],
+    "event_tokens_stripped": [
+      "harvey",
+      "irma",
+      "maria",
+      "houston",
+      "florida",
+      "puerto rico",
+      "texas",
+      "miami",
+      "tampa",
+      "keys",
+      "mexico",
+      "mexico city",
+      "oaxaca",
+      "puebla",
+      "iraq",
+      "iran",
+      "kermanshah",
+      "california",
+      "napa",
+      "sonoma",
+      "santa rosa",
+      "ventura",
+      "srilanka",
+      "sri lanka",
+      "colombo",
+      "ceylon",
+      "joplin",
+      "missouri",
+      "mo tornado",
+      "joplin mo"
+    ],
+    "max_samples": null,
+    "seed": 42
+  },
+  "num_test_samples": 4367,
+  "num_with_image": 4367,
+  "num_text_only": 0,
+  "disaster_classes": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "results": {
+    "text_only_original": {
+      "accuracy": 0.6725,
+      "f1_weighted": 0.8042,
+      "f1_macro": 0.1608,
+      "precision": 1.0,
+      "recall": 0.6725,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 1.0,
+          "recall": 0.6725,
+          "f1": 0.8042
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          193,
+          307,
+          50,
+          2937,
+          880
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_original": {
+      "accuracy": 0.9595,
+      "f1_weighted": 0.9793,
+      "f1_macro": 0.2448,
+      "precision": 1.0,
+      "recall": 0.9595,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 1.0,
+          "recall": 0.9595,
+          "f1": 0.9793
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          58,
+          50,
+          69,
+          4190
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane"
+      ]
+    },
+    "text_only_stripped": {
+      "accuracy": 0.3577,
+      "f1_weighted": 0.5269,
+      "f1_macro": 0.1054,
+      "precision": 1.0,
+      "recall": 0.3577,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 1.0,
+          "recall": 0.3577,
+          "f1": 0.5269
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          849,
+          912,
+          116,
+          1562,
+          928
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_stripped": {
+      "accuracy": 0.8617,
+      "f1_weighted": 0.9257,
+      "f1_macro": 0.1851,
+      "precision": 1.0,
+      "recall": 0.8617,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 1.0,
+          "recall": 0.8617,
+          "f1": 0.9257
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          231,
+          174,
+          196,
+          3763,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    }
+  },
+  "deltas": {
+    "accuracy_drop_from_stripping_text": 0.3148,
+    "image_branch_contribution_original": 0.287,
+    "image_branch_contribution_stripped": 0.504
+  },
+  "qualitative_examples": [
+    {
+      "original_text": "florida church team who helped in houston, returns to help their own city after... URL URL",
+      "stripped_text": "church team who helped in , returns to help their own city after... URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "key deer surprises martin county rapid response crews in irma aftermath. URL URL",
+      "stripped_text": "key deer surprises martin county rapid response crews in aftermath. URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "flood",
+      "image_used": true
+    },
+    {
+      "original_text": "georgia uses crowdsourced damage reporting site during irma URL URL",
+      "stripped_text": "georgia uses crowdsourced damage reporting site during URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "u.s. stock futures kept in check by worries over north korea, hurricane irma URL URL",
+      "stripped_text": "u.s. stock futures kept in check by worries over north korea, URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "click here play_button URL eu news europeunion right_arrow deadly public health crisis looms in florida after irma URL",
+      "stripped_text": "click here play_button URL eu news europeunion right_arrow deadly public health crisis looms in after URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "USER USER USER USER shingles blown off the roofs by hurricane irma! URL",
+      "stripped_text": "USER USER USER USER shingles blown off the roofs by ! URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "USER USER USER USER shingles blown off the roofs by hurricane irma! URL",
+      "stripped_text": "USER USER USER USER shingles blown off the roofs by ! URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "USER USER USER USER shingles blown off the roofs by hurricane irma! URL",
+      "stripped_text": "USER USER USER USER shingles blown off the roofs by ! URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "USER USER USER USER shingles blown off the roofs by hurricane irma! URL",
+      "stripped_text": "USER USER USER USER shingles blown off the roofs by ! URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "will republican mayors crack the party's wall of climate denial? USER explores. actonclimate irma URL",
+      "stripped_text": "will republican mayors crack the party's wall of climate denial? USER explores. actonclimate URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "joining us now is USER to discuss the aftermath of irma politicsnation URL",
+      "stripped_text": "joining us now is USER to discuss the aftermath of politicsnation URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "irma got you down? we have something to cheer you up! we're extending our labor day special! visit us \u00e4 URL",
+      "stripped_text": "got you down? we have something to cheer you up! we're extending our labor day special! visit us \u00e4 URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "rt USER : when someone asks u if hurricane irma still category 5 URL",
+      "stripped_text": "rt USER : when someone asks u if still category 5 URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "rt USER : happy birthday ben! hope you're surviving irma USER URL",
+      "stripped_text": "rt USER : happy birthday ben! hope you're surviving USER URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "i survived hurricane irma. my god is merciful. URL",
+      "stripped_text": "i survived . my god is merciful. URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    }
+  ]
+}

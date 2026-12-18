@@ -1,0 +1,12 @@
+% Standalone build of the TikZ figure for separate upload (Elsevier requires figures as separate files).
+\documentclass[border=4pt]{standalone}
+\usepackage{amsmath,amssymb,graphicx,xcolor,tikz}
+\usepackage[normalem]{ulem}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit, backgrounds, calc}
+\definecolor{cEarthquake}{HTML}{257DE0}\definecolor{cFlood}{HTML}{00B894}\definecolor{cWildfire}{HTML}{F47230}
+\definecolor{cHurricane}{HTML}{F2A600}\definecolor{cTornado}{HTML}{EE7FAC}
+\graphicspath{{../}}
+\input{../p1_example}
+\begin{document}
+\input{../figs/fig_arch_tikz}
+\end{document}

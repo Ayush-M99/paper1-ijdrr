@@ -1,0 +1,67 @@
+{
+  "config": "paper1/config/_runs_v3/base_in1k_s123.yaml",
+  "near_dup_threshold": 0.8,
+  "joplin_tornado_test": {
+    "n": 507,
+    "n_dedup": 436,
+    "n_removed": 71,
+    "original_full": {
+      "accuracy": 1.0,
+      "f1_macro": 0.2
+    },
+    "original_dedup": {
+      "accuracy": 1.0,
+      "f1_macro": 0.2
+    },
+    "stripped_full": {
+      "accuracy": 0.6252465483234714,
+      "f1_macro": 0.15388349514563107
+    },
+    "stripped_dedup": {
+      "accuracy": 0.6192660550458715,
+      "f1_macro": 0.15297450424929177
+    }
+  },
+  "nepal_test": {
+    "n": 1659,
+    "n_dedup": 1610,
+    "n_removed": 49,
+    "original_full": {
+      "accuracy": 0.9987944544906571,
+      "f1_macro": 0.19987937273823883
+    },
+    "original_dedup": {
+      "accuracy": 0.9987577639751553,
+      "f1_macro": 0.19987569919204476
+    },
+    "stripped_full": {
+      "accuracy": 0.9987944544906571,
+      "f1_macro": 0.19987937273823883
+    },
+    "stripped_dedup": {
+      "accuracy": 0.9987577639751553,
+      "f1_macro": 0.19987569919204476
+    }
+  },
+  "queensland_test": {
+    "n": 1625,
+    "n_dedup": 890,
+    "n_removed": 735,
+    "original_full": {
+      "accuracy": 0.9938461538461538,
+      "f1_macro": 0.1993827160493827
+    },
+    "original_dedup": {
+      "accuracy": 0.9887640449438202,
+      "f1_macro": 0.19887005649717515
+    },
+    "stripped_full": {
+      "accuracy": 0.9747692307692307,
+      "f1_macro": 0.19744468681832344
+    },
+    "stripped_dedup": {
+      "accuracy": 0.9640449438202248,
+      "f1_macro": 0.1963386727688787
+    }
+  }
+}

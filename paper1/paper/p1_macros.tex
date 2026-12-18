@@ -1,0 +1,36 @@
+% Shared preamble additions for paper1_ieee.tex and paper1_iscram.tex.
+\newcommand{\pending}[1]{\textcolor{red}{\textbf{[#1]}}}  % TODO marker: must be zero before submission
+\providecommand{\pmsd}[1]{{\,\scriptsize$\pm$#1}}           % "± sd" suffix used in p1_numbers.tex
+\newcommand{\meanonly}[1]{{\renewcommand{\pmsd}[1]{}#1}}   % print a "mean ± sd" macro as mean only
+\usepackage{amsmath}
+\makeatletter\@ifundefined{mathbb}{\usepackage{amssymb}}{}\makeatother  % iscram.cls already provides \mathbb via newtx
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{adjustbox}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit, backgrounds, calc}
+\tikzset{
+  block/.style={rectangle, rounded corners=4pt, draw=black!60, fill=gray!8,
+    minimum height=2em, minimum width=3.3cm, align=center, font=\small},
+  fusionblock/.style={rectangle, rounded corners=4pt, draw=black!70, fill=black!5,
+    minimum height=1.9em, align=center, font=\small},
+  arrow/.style={-Stealth, thick, draw=black!70},
+  gate/.style={circle, draw=orange!80!black, fill=orange!15, minimum size=1.5em,
+    font=\footnotesize\bfseries, inner sep=1pt},
+  concat/.style={circle, draw=blue!70!black, fill=blue!10, minimum size=1.5em,
+    font=\footnotesize\bfseries, inner sep=1pt},
+}
+
+% Section cross-references: numbered in IEEE; ISCRAM sections are unnumbered, so print the title there.
+\providecommand{\secref}[1]{Section~\ref{#1}}
+\providecommand{\Secref}[1]{Section~\ref{#1}}
+
+% Figures: class colours (same validated palette as the matplotlib figures), struck-out words, example-post macros.
+\usepackage[normalem]{ulem}
+\definecolor{cEarthquake}{HTML}{257DE0}
+\definecolor{cFlood}{HTML}{00B894}
+\definecolor{cWildfire}{HTML}{F47230}
+\definecolor{cHurricane}{HTML}{F2A600}
+\definecolor{cTornado}{HTML}{EE7FAC}
+\input{p1_example}

@@ -1,0 +1,180 @@
+PASS  tapt_inc_s42 text_only_original unchanged by strict rule  [0.9923 vs 0.9923]
+PASS  tapt_inc_s42 fusion_original unchanged by strict rule  [0.9937 vs 0.9937]
+PASS  tapt_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  tapt_inc_s42 strict heldout
+PASS  tapt_inc_s42 strict late fusion
+PASS  tapt_inc_s123 text_only_original unchanged by strict rule  [0.9930 vs 0.9930]
+PASS  tapt_inc_s123 fusion_original unchanged by strict rule  [0.9960 vs 0.9960]
+PASS  tapt_inc_s123 used strict token list  [['*quake*', '*seism*']]
+PASS  tapt_inc_s123 strict heldout
+PASS  tapt_inc_s123 strict late fusion
+PASS  tapt_inc_s456 text_only_original unchanged by strict rule  [0.9942 vs 0.9942]
+PASS  tapt_inc_s456 fusion_original unchanged by strict rule  [0.9949 vs 0.9949]
+PASS  tapt_inc_s456 used strict token list  [['*quake*', '*seism*']]
+PASS  tapt_inc_s456 strict heldout
+PASS  tapt_inc_s456 strict late fusion
+PASS  base_inc_s42 text_only_original unchanged by strict rule  [0.9658 vs 0.9658]
+PASS  base_inc_s42 fusion_original unchanged by strict rule  [0.9942 vs 0.9942]
+PASS  base_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  base_inc_s42 strict heldout
+PASS  base_inc_s42 strict late fusion
+PASS  base_inc_s123 text_only_original unchanged by strict rule  [0.9445 vs 0.9445]
+PASS  base_inc_s123 fusion_original unchanged by strict rule  [0.9918 vs 0.9918]
+PASS  base_inc_s123 used strict token list  [['*quake*', '*seism*']]
+PASS  base_inc_s123 strict heldout
+PASS  base_inc_s123 strict late fusion
+PASS  base_inc_s456 text_only_original unchanged by strict rule  [0.9560 vs 0.9560]
+PASS  base_inc_s456 fusion_original unchanged by strict rule  [0.9949 vs 0.9949]
+PASS  base_inc_s456 used strict token list  [['*quake*', '*seism*']]
+PASS  base_inc_s456 strict heldout
+PASS  base_inc_s456 strict late fusion
+PASS  tapt_in1k_s42 text_only_original unchanged by strict rule  [0.9916 vs 0.9916]
+PASS  tapt_in1k_s42 fusion_original unchanged by strict rule  [0.9942 vs 0.9942]
+PASS  tapt_in1k_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  tapt_in1k_s42 strict heldout
+PASS  tapt_in1k_s123 text_only_original unchanged by strict rule  [0.9811 vs 0.9811]
+PASS  tapt_in1k_s123 fusion_original unchanged by strict rule  [0.9942 vs 0.9942]
+PASS  tapt_in1k_s123 used strict token list  [['*quake*', '*seism*']]
+PASS  tapt_in1k_s123 strict heldout
+PASS  tapt_in1k_s456 text_only_original unchanged by strict rule  [0.9920 vs 0.9920]
+PASS  tapt_in1k_s456 fusion_original unchanged by strict rule  [0.9948 vs 0.9948]
+PASS  tapt_in1k_s456 used strict token list  [['*quake*', '*seism*']]
+PASS  tapt_in1k_s456 strict heldout
+PASS  base_in1k_s42 text_only_original unchanged by strict rule  [0.9542 vs 0.9542]
+PASS  base_in1k_s42 fusion_original unchanged by strict rule  [0.9937 vs 0.9937]
+PASS  base_in1k_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  base_in1k_s42 strict heldout
+PASS  base_in1k_s123 text_only_original unchanged by strict rule  [0.9595 vs 0.9595]
+PASS  base_in1k_s123 fusion_original unchanged by strict rule  [0.9942 vs 0.9942]
+PASS  base_in1k_s123 used strict token list  [['*quake*', '*seism*']]
+PASS  base_in1k_s123 strict heldout
+PASS  base_in1k_s456 text_only_original unchanged by strict rule  [0.9284 vs 0.9284]
+PASS  base_in1k_s456 fusion_original unchanged by strict rule  [0.9909 vs 0.9909]
+PASS  base_in1k_s456 used strict token list  [['*quake*', '*seism*']]
+PASS  base_in1k_s456 strict heldout
+PASS  leak_inc_s42 text_only_original unchanged by strict rule  [0.9960 vs 0.9960]
+PASS  leak_inc_s42 fusion_original unchanged by strict rule  [0.9963 vs 0.9963]
+PASS  leak_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  leak_inc_s42 strict heldout
+PASS  leak_inc_s42 strict late fusion
+PASS  loeo hurricane_harvey_inc_s42 text_only_original unchanged by strict rule  [0.2905 vs 0.2905]
+PASS  loeo hurricane_harvey_inc_s42 fusion_original unchanged by strict rule  [0.8682 vs 0.8682]
+PASS  loeo hurricane_harvey_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo hurricane_harvey_inc_s42 strict late fusion
+PASS  loeo hurricane_harvey_in1k_s42 text_only_original unchanged by strict rule  [0.3057 vs 0.3057]
+PASS  loeo hurricane_harvey_in1k_s42 fusion_original unchanged by strict rule  [0.8559 vs 0.8559]
+PASS  loeo hurricane_harvey_in1k_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo hurricane_harvey_in1k_s42 strict late fusion
+PASS  loeo hurricane_irma_inc_s42 text_only_original unchanged by strict rule  [0.4000 vs 0.4000]
+PASS  loeo hurricane_irma_inc_s42 fusion_original unchanged by strict rule  [0.9146 vs 0.9146]
+PASS  loeo hurricane_irma_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo hurricane_irma_inc_s42 strict late fusion
+PASS  loeo hurricane_irma_in1k_s42 text_only_original unchanged by strict rule  [0.6725 vs 0.6725]
+PASS  loeo hurricane_irma_in1k_s42 fusion_original unchanged by strict rule  [0.9595 vs 0.9595]
+PASS  loeo hurricane_irma_in1k_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo hurricane_irma_in1k_s42 strict late fusion
+PASS  loeo hurricane_maria_inc_s42 text_only_original unchanged by strict rule  [0.4759 vs 0.4759]
+PASS  loeo hurricane_maria_inc_s42 fusion_original unchanged by strict rule  [0.9664 vs 0.9664]
+PASS  loeo hurricane_maria_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo hurricane_maria_inc_s42 strict late fusion
+PASS  loeo hurricane_maria_in1k_s42 text_only_original unchanged by strict rule  [0.3804 vs 0.3804]
+PASS  loeo hurricane_maria_in1k_s42 fusion_original unchanged by strict rule  [0.9677 vs 0.9677]
+PASS  loeo hurricane_maria_in1k_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo hurricane_maria_in1k_s42 strict late fusion
+PASS  loeo mexico_earthquake_inc_s42 text_only_original unchanged by strict rule  [0.5503 vs 0.5503]
+PASS  loeo mexico_earthquake_inc_s42 fusion_original unchanged by strict rule  [0.4335 vs 0.4335]
+PASS  loeo mexico_earthquake_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo mexico_earthquake_inc_s42 strict late fusion
+PASS  loeo mexico_earthquake_in1k_s42 text_only_original unchanged by strict rule  [0.5151 vs 0.5151]
+PASS  loeo mexico_earthquake_in1k_s42 fusion_original unchanged by strict rule  [0.4644 vs 0.4644]
+PASS  loeo mexico_earthquake_in1k_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo mexico_earthquake_in1k_s42 strict late fusion
+PASS  loeo iraq_iran_earthquake_inc_s42 text_only_original unchanged by strict rule  [0.9914 vs 0.9914]
+PASS  loeo iraq_iran_earthquake_inc_s42 fusion_original unchanged by strict rule  [0.9777 vs 0.9777]
+PASS  loeo iraq_iran_earthquake_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo iraq_iran_earthquake_inc_s42 strict late fusion
+PASS  loeo iraq_iran_earthquake_in1k_s42 text_only_original unchanged by strict rule  [0.9966 vs 0.9966]
+PASS  loeo iraq_iran_earthquake_in1k_s42 fusion_original unchanged by strict rule  [0.9708 vs 0.9708]
+PASS  loeo iraq_iran_earthquake_in1k_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo iraq_iran_earthquake_in1k_s42 strict late fusion
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_inc_s42 text_only_original unchanged by strict rule  [0.2772 vs 0.2772]
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_inc_s42 fusion_original unchanged by strict rule  [0.2772 vs 0.2772]
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_inc_s42 strict late fusion
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_in1k_s42 text_only_original unchanged by strict rule  [0.0579 vs 0.0579]
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_in1k_s42 fusion_original unchanged by strict rule  [0.0579 vs 0.0579]
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_in1k_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_in1k_s42 strict late fusion
+PASS  loeo srilanka_floods_inc_s42 text_only_original unchanged by strict rule  [0.1893 vs 0.1893]
+PASS  loeo srilanka_floods_inc_s42 fusion_original unchanged by strict rule  [0.0039 vs 0.0039]
+PASS  loeo srilanka_floods_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo srilanka_floods_inc_s42 strict late fusion
+PASS  loeo srilanka_floods_in1k_s42 text_only_original unchanged by strict rule  [0.3353 vs 0.3353]
+PASS  loeo srilanka_floods_in1k_s42 fusion_original unchanged by strict rule  [0.0138 vs 0.0138]
+PASS  loeo srilanka_floods_in1k_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo srilanka_floods_in1k_s42 strict late fusion
+PASS  loeo ACL_ICWSM_Queensland_Floods_inc_s42 text_only_original unchanged by strict rule  [0.1117 vs 0.1117]
+PASS  loeo ACL_ICWSM_Queensland_Floods_inc_s42 fusion_original unchanged by strict rule  [0.1117 vs 0.1117]
+PASS  loeo ACL_ICWSM_Queensland_Floods_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo ACL_ICWSM_Queensland_Floods_inc_s42 strict late fusion
+PASS  loeo ACL_ICWSM_Queensland_Floods_in1k_s42 text_only_original unchanged by strict rule  [0.0129 vs 0.0129]
+PASS  loeo ACL_ICWSM_Queensland_Floods_in1k_s42 fusion_original unchanged by strict rule  [0.0129 vs 0.0129]
+PASS  loeo ACL_ICWSM_Queensland_Floods_in1k_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo ACL_ICWSM_Queensland_Floods_in1k_s42 strict late fusion
+PASS  loeo california_wildfires_zs_inc_s42 text_only_original unchanged by strict rule  [0.0000 vs 0.0000]
+PASS  loeo california_wildfires_zs_inc_s42 fusion_original unchanged by strict rule  [0.0000 vs 0.0000]
+PASS  loeo california_wildfires_zs_inc_s42 used strict token list  [['*quake*', '*seism*']]
+PASS  loeo california_wildfires_zs_inc_s42 strict late fusion
+PASS  strict late_fusion\base_inc_s123.json uses clean5 head
+PASS  strict late_fusion\base_inc_s123.json original late_mean unchanged  [0.9363 vs 0.9363]
+PASS  strict late_fusion\base_inc_s42.json uses clean5 head
+PASS  strict late_fusion\base_inc_s42.json original late_mean unchanged  [0.9649 vs 0.9649]
+PASS  strict late_fusion\base_inc_s456.json uses clean5 head
+PASS  strict late_fusion\base_inc_s456.json original late_mean unchanged  [0.9511 vs 0.9511]
+PASS  strict late_fusion\leak_inc_s42.json uses clean5 head
+PASS  strict late_fusion\leak_inc_s42.json original late_mean unchanged  [0.9951 vs 0.9951]
+PASS  strict late_fusion\tapt_inc_s123.json uses clean5 head
+PASS  strict late_fusion\tapt_inc_s123.json original late_mean unchanged  [0.9925 vs 0.9925]
+PASS  strict late_fusion\tapt_inc_s42.json uses clean5 head
+PASS  strict late_fusion\tapt_inc_s42.json original late_mean unchanged  [0.9927 vs 0.9927]
+PASS  strict late_fusion\tapt_inc_s456.json uses clean5 head
+PASS  strict late_fusion\tapt_inc_s456.json original late_mean unchanged  [0.9939 vs 0.9939]
+PASS  strict loeo\late_fusion\ACL_ICWSM_Nepal_Earthquake_in1k_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\ACL_ICWSM_Nepal_Earthquake_in1k_s42.json original late_mean unchanged  [0.0579 vs 0.0579]
+PASS  strict loeo\late_fusion\ACL_ICWSM_Nepal_Earthquake_inc_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\ACL_ICWSM_Nepal_Earthquake_inc_s42.json original late_mean unchanged  [0.2772 vs 0.2772]
+PASS  strict loeo\late_fusion\ACL_ICWSM_Queensland_Floods_in1k_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\ACL_ICWSM_Queensland_Floods_in1k_s42.json original late_mean unchanged  [0.0129 vs 0.0129]
+PASS  strict loeo\late_fusion\ACL_ICWSM_Queensland_Floods_inc_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\ACL_ICWSM_Queensland_Floods_inc_s42.json original late_mean unchanged  [0.1117 vs 0.1117]
+PASS  strict loeo\late_fusion\california_wildfires_zs_inc_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\california_wildfires_zs_inc_s42.json original late_mean unchanged  [0.2832 vs 0.2832]
+PASS  strict loeo\late_fusion\hurricane_harvey_in1k_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\hurricane_harvey_in1k_s42.json original late_mean unchanged  [0.2660 vs 0.2660]
+PASS  strict loeo\late_fusion\hurricane_harvey_inc_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\hurricane_harvey_inc_s42.json original late_mean unchanged  [0.2343 vs 0.2343]
+PASS  strict loeo\late_fusion\hurricane_irma_in1k_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\hurricane_irma_in1k_s42.json original late_mean unchanged  [0.6492 vs 0.6492]
+PASS  strict loeo\late_fusion\hurricane_irma_inc_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\hurricane_irma_inc_s42.json original late_mean unchanged  [0.3934 vs 0.3934]
+PASS  strict loeo\late_fusion\hurricane_maria_in1k_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\hurricane_maria_in1k_s42.json original late_mean unchanged  [0.3628 vs 0.3628]
+PASS  strict loeo\late_fusion\hurricane_maria_inc_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\hurricane_maria_inc_s42.json original late_mean unchanged  [0.4616 vs 0.4616]
+PASS  strict loeo\late_fusion\iraq_iran_earthquake_in1k_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\iraq_iran_earthquake_in1k_s42.json original late_mean unchanged  [0.9966 vs 0.9966]
+PASS  strict loeo\late_fusion\iraq_iran_earthquake_inc_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\iraq_iran_earthquake_inc_s42.json original late_mean unchanged  [0.9914 vs 0.9914]
+PASS  strict loeo\late_fusion\mexico_earthquake_in1k_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\mexico_earthquake_in1k_s42.json original late_mean unchanged  [0.6201 vs 0.6201]
+PASS  strict loeo\late_fusion\mexico_earthquake_inc_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\mexico_earthquake_inc_s42.json original late_mean unchanged  [0.6451 vs 0.6451]
+PASS  strict loeo\late_fusion\srilanka_floods_in1k_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\srilanka_floods_in1k_s42.json original late_mean unchanged  [0.3649 vs 0.3649]
+PASS  strict loeo\late_fusion\srilanka_floods_inc_s42.json uses clean5 head
+PASS  strict loeo\late_fusion\srilanka_floods_inc_s42.json original late_mean unchanged  [0.2130 vs 0.2130]
+PASS  strict log present
+PASS  strict log has no FATAL  [0]
+PASS  strict log has no Traceback  [0]
+
+ALL PASS

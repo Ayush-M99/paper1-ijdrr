@@ -1,0 +1,561 @@
+{
+  "config": {
+    "disaster_tokens_stripped": [
+      "earthquake",
+      "earthquakes",
+      "quake",
+      "quakes",
+      "tremor",
+      "tremors",
+      "seismic",
+      "aftershock",
+      "aftershocks",
+      "flood",
+      "flooding",
+      "flooded",
+      "floods",
+      "inundation",
+      "floodwater",
+      "floodwaters",
+      "wildfire",
+      "wildfires",
+      "bushfire",
+      "bushfires",
+      "forest fire",
+      "forest fires",
+      "brush fire",
+      "brush fires",
+      "hurricane",
+      "hurricanes",
+      "cyclone",
+      "cyclones",
+      "typhoon",
+      "typhoons",
+      "tropical storm",
+      "tropical storms",
+      "tornado",
+      "tornadoes",
+      "twister",
+      "twisters",
+      "funnel cloud",
+      "funnel clouds",
+      "supercell",
+      "supercells"
+    ],
+    "event_tokens_stripped": [
+      "harvey",
+      "irma",
+      "maria",
+      "houston",
+      "florida",
+      "puerto rico",
+      "texas",
+      "miami",
+      "tampa",
+      "keys",
+      "mexico",
+      "mexico city",
+      "oaxaca",
+      "puebla",
+      "iraq",
+      "iran",
+      "kermanshah",
+      "california",
+      "napa",
+      "sonoma",
+      "santa rosa",
+      "ventura",
+      "srilanka",
+      "sri lanka",
+      "colombo",
+      "ceylon",
+      "joplin",
+      "missouri",
+      "mo tornado",
+      "joplin mo"
+    ],
+    "max_samples": null,
+    "seed": 42
+  },
+  "num_test_samples": 3867,
+  "num_with_image": 0,
+  "num_text_only": 3867,
+  "disaster_classes": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "results": {
+    "text_only_original": {
+      "accuracy": 0.2772,
+      "f1_weighted": 0.4341,
+      "f1_macro": 0.0868,
+      "precision": 1.0,
+      "recall": 0.2772,
+      "per_class": {
+        "earthquake": {
+          "precision": 1.0,
+          "recall": 0.2772,
+          "f1": 0.4341
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1072,
+          2653,
+          3,
+          2,
+          137
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_original": {
+      "accuracy": 0.2772,
+      "f1_weighted": 0.4341,
+      "f1_macro": 0.0868,
+      "precision": 1.0,
+      "recall": 0.2772,
+      "per_class": {
+        "earthquake": {
+          "precision": 1.0,
+          "recall": 0.2772,
+          "f1": 0.4341
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1072,
+          2653,
+          3,
+          2,
+          137
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "text_only_stripped": {
+      "accuracy": 0.0403,
+      "f1_weighted": 0.0776,
+      "f1_macro": 0.0155,
+      "precision": 1.0,
+      "recall": 0.0403,
+      "per_class": {
+        "earthquake": {
+          "precision": 1.0,
+          "recall": 0.0403,
+          "f1": 0.0776
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          156,
+          3529,
+          2,
+          3,
+          177
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_stripped": {
+      "accuracy": 0.0403,
+      "f1_weighted": 0.0776,
+      "f1_macro": 0.0155,
+      "precision": 1.0,
+      "recall": 0.0403,
+      "per_class": {
+        "earthquake": {
+          "precision": 1.0,
+          "recall": 0.0403,
+          "f1": 0.0776
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          156,
+          3529,
+          2,
+          3,
+          177
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    }
+  },
+  "deltas": {
+    "accuracy_drop_from_stripping_text": 0.2369,
+    "image_branch_contribution_original": 0.0,
+    "image_branch_contribution_stripped": 0.0
+  },
+  "qualitative_examples": [
+    {
+      "original_text": "Death Toll From Nepal Quake Jumps Over 2,100: The earthquake struck near Kathmandu, Nepal's capital. http://t.co/hKXNx1gmkf",
+      "stripped_text": "Death Toll From Nepal Jumps Over 2,100: The struck near Kathmandu, Nepal's capital. http://t.co/hKXNx1gmkf",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "#Kathmandu #earthquake sad and worried, waiting for news",
+      "stripped_text": "#Kathmandu # sad and worried, waiting for news",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "the earthquake in nepal is awful :(",
+      "stripped_text": "the in nepal is awful :(",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "Before and after photographs: Devastating earthquake wipes off important monuments in Nepal ... - http://t.co/hOy97dL0Hu #NewsInTweetsIndia",
+      "stripped_text": "Before and after photographs: Devastating wipes off important monuments in Nepal ... - http://t.co/hOy97dL0Hu #NewsInTweetsIndia",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "Nepal death toll from quake rises to 449: police http://t.co/zuYQah5piY",
+      "stripped_text": "Nepal death toll from rises to 449: police http://t.co/zuYQah5piY",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "Breaks my heart to hear the real life stories of the Nepal earthquake: Waiting in limbo for the flight home http://t.co/tt6t0piuoC",
+      "stripped_text": "Breaks my heart to hear the real life stories of the Nepal : Waiting in limbo for the flight home http://t.co/tt6t0piuoC",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "adaderana: Nepal earthquake- SLAF flight departs Kathmandu  #lka #srilanka:    Ada Derana  @adaderana     :Nep... http://t.co/tfZSpGe25R",
+      "stripped_text": "adaderana: Nepal - SLAF flight departs Kathmandu #lka # : Ada Derana @adaderana :Nep... http://t.co/tfZSpGe25R",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "Nepal earthquake: Nine New Zealanders still unaccounted for http://t.co/W44ZgV4oAn via @nzherald",
+      "stripped_text": "Nepal : Nine New Zealanders still unaccounted for http://t.co/W44ZgV4oAn via @nzherald",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "Southern California Firefighters on Standby for Nepal Deployment http://t.co/JcWfUk3X9S liveleakfun  http://t.co/IONWArVRFy",
+      "stripped_text": "Southern Firefighters on Standby for Nepal Deployment http://t.co/JcWfUk3X9S liveleakfun http://t.co/IONWArVRFy",
+      "true_label": "earthquake",
+      "text_only_original_pred": "wildfire",
+      "fusion_original_pred": "wildfire",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "Developing: Nepal Quake Triggers Mount Everest Avalanche http://t.co/Et9NAYcsg7",
+      "stripped_text": "Developing: Nepal Triggers Mount Everest Avalanche http://t.co/Et9NAYcsg7",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "20000 #RSS swayamsevaks  are rescuing #Earthquake hit #Nepal.!! #ProudOnRSS #IndiaWithNepal",
+      "stripped_text": "20000 #RSS swayamsevaks are rescuing # hit #Nepal.!! #ProudOnRSS #IndiaWithNepal",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "Israel Sending Aid Teams to Nepal After Quake: Israel was sending a delegation to Nepal Saturday to determine ... http://t.co/fjRuwl9vZI",
+      "stripped_text": "Israel Sending Aid Teams to Nepal After : Israel was sending a delegation to Nepal Saturday to determine ... http://t.co/fjRuwl9vZI",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "RT @DynResearch: Nepal Telecom survives 7.8 earthquake, while smaller ISPs suffer outages http://t.co/qAJYxT9hE7 http://t.co/0f6R3r0DOW",
+      "stripped_text": "RT @DynResearch: Nepal Telecom survives 7.8 , while smaller ISPs suffer outages http://t.co/qAJYxT9hE7 http://t.co/0f6R3r0DOW",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "RT @himanshugolchha: Help make it happen for Nepal Earthquake Relief Fund: Worst affected areas on @indiegogo http://t.co/3eOhl2lzAn",
+      "stripped_text": "RT @himanshugolchha: Help make it happen for Nepal Relief Fund: Worst affected areas on @indiegogo http://t.co/3eOhl2lzAn",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "Already 500 deaths reported following #Nepal earthquake tragedy. Awful scenes of bodies recovered and survivors being pulled from rubble.",
+      "stripped_text": "Already 500 deaths reported following #Nepal tragedy. Awful scenes of bodies recovered and survivors being pulled from rubble.",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    }
+  ]
+}

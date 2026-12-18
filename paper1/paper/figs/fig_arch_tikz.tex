@@ -1,0 +1,39 @@
+% Figure: model under test, with the example post of Figure 1 flowing through it.
+% Output probabilities: main model (TAPT + Incidents1M, seed 42), original text (p1_example.tex).
+\linespread{1}\selectfont
+\begin{tikzpicture}[font=\small, >=Stealth,
+  enc/.style={rectangle, rounded corners=3pt, draw=black!50, text width=2.75cm, align=center, inner sep=4pt, minimum height=1.15cm},
+  feat/.style={rectangle, rounded corners=2pt, draw=black!40, fill=white, text width=1.75cm, align=center, inner sep=3pt, minimum height=0.9cm},
+  ar/.style={->, thick, draw=black!60}]
+% text path (top)
+\node[rectangle, rounded corners=3pt, draw=black!25, fill=black!3, text width=3.3cm, align=left, inner sep=5pt, font=\footnotesize] (txt) {\textbf{Text}\\[1pt]\itshape \ExText};
+\node[enc, fill=blue!8, right=0.55cm of txt] (bert) {DistilBERT\\{\footnotesize Base or TAPT}};
+\node[feat, right=0.45cm of bert] (t) {$\mathbf{t}\in\mathbb{R}^{768}$\\{\scriptsize\texttt{[CLS]} token}};
+% image path (bottom)
+\node[below=0.55cm of txt, inner sep=0pt] (img) {\includegraphics[width=3.4cm]{figs/example_post.jpg}};
+\node[font=\footnotesize, anchor=south west, inner sep=2pt, fill=white, fill opacity=0.85, text opacity=1] at (img.north west) {\textbf{Image}};
+\node[enc, fill=green!8, right=0.55cm of img] (eff) {EfficientNet-B0\\{\footnotesize ImageNet or Incidents1M}};
+\node[feat, right=0.45cm of eff] (v) {$\mathbf{v}\in\mathbb{R}^{1280}$\\{\scriptsize pooled}};
+\node[circle, draw=orange!80!black, fill=orange!15, inner sep=1.5pt, minimum size=1.05cm, right=0.45cm of v, font=\footnotesize] (g) {$\times\sigma(g)\,m$};
+\node[below=0.05cm of g, font=\scriptsize, text width=2.6cm, align=center, color=black!65] {gate $\sigma(g)$; mask $m=0$ if no image};
+% fusion
+\coordinate (mid) at ($(t)!0.5!(v)$);
+\node[circle, draw=blue!70!black, fill=blue!10, inner sep=1pt, minimum size=0.75cm, font=\footnotesize\bfseries] (cat) at ([xshift=0.75cm]g.east |- mid) {cat};
+\node[rectangle, rounded corners=3pt, draw=black!60, fill=black!5, right=0.45cm of cat, text width=2.3cm, align=center, inner sep=4pt, font=\footnotesize] (head) {LayerNorm\\Linear 2048$\to$512\\GELU\\Linear 512$\to$5};
+\draw[ar] (txt) -- (bert); \draw[ar] (bert) -- (t);
+\draw[ar] (img) -- (eff); \draw[ar] (eff) -- (v); \draw[ar] (v) -- (g);
+\draw[ar] (t.east) -| (cat.north);
+\draw[ar] (g.east) -| (cat.south);
+\draw[ar] (cat) -- (head);
+% output probabilities
+\begin{scope}[shift={($(head.south)+(-1.75,-1.0)$)}]
+  \node[anchor=west, font=\footnotesize\bfseries] at (0,0.32) {Softmax output};
+  \foreach \lab/\val/\col [count=\i] in {earthquake/\ExMainFOEarthquake/cEarthquake, flood/\ExMainFOFlood/cFlood, wildfire/\ExMainFOWildfire/cWildfire, hurricane/\ExMainFOHurricane/cHurricane, tornado/\ExMainFOTornado/cTornado} {
+    \node[anchor=east, font=\scriptsize] at (1.35,-0.38*\i) {\lab};
+    \draw[black!15] (1.45,-0.38*\i-0.12) rectangle (2.95,-0.38*\i+0.12);
+    \fill[\col] (1.45,-0.38*\i-0.12) rectangle ({1.45+1.5*\val/100},-0.38*\i+0.12);
+    \node[anchor=west, font=\scriptsize] at (3.0,-0.38*\i) {\val\%};
+  }
+\end{scope}
+\draw[ar] (head.south) -- ++(0,-0.32);
+\end{tikzpicture}

@@ -1,0 +1,229 @@
+PASS  tapt_inc_s42 hard_split
+PASS  tapt_inc_s42 joplin
+PASS  tapt_inc_s42 acl_icwsm
+PASS  tapt_inc_s42 heldout_dedup
+PASS  tapt_inc_s42 late fusion
+PASS  tapt_inc_s42 log has no FATAL  [0]
+PASS  tapt_inc_s42 no P2 shortcut dropout
+PASS  tapt_inc_s42 text encoder = tapt
+PASS  tapt_inc_s42 image encoder = inc
+PASS  tapt_inc_s123 hard_split
+PASS  tapt_inc_s123 joplin
+PASS  tapt_inc_s123 acl_icwsm
+PASS  tapt_inc_s123 heldout_dedup
+PASS  tapt_inc_s123 late fusion
+PASS  tapt_inc_s123 log has no FATAL  [0]
+PASS  tapt_inc_s123 no P2 shortcut dropout
+PASS  tapt_inc_s123 text encoder = tapt
+PASS  tapt_inc_s123 image encoder = inc
+PASS  tapt_inc_s456 hard_split
+PASS  tapt_inc_s456 joplin
+PASS  tapt_inc_s456 acl_icwsm
+PASS  tapt_inc_s456 heldout_dedup
+PASS  tapt_inc_s456 late fusion
+PASS  tapt_inc_s456 log has no FATAL  [0]
+PASS  tapt_inc_s456 no P2 shortcut dropout
+PASS  tapt_inc_s456 text encoder = tapt
+PASS  tapt_inc_s456 image encoder = inc
+PASS  base_inc_s42 hard_split
+PASS  base_inc_s42 joplin
+PASS  base_inc_s42 acl_icwsm
+PASS  base_inc_s42 heldout_dedup
+PASS  base_inc_s42 late fusion
+PASS  base_inc_s42 log has no FATAL  [0]
+PASS  base_inc_s42 no P2 shortcut dropout
+PASS  base_inc_s42 text encoder = base
+PASS  base_inc_s42 image encoder = inc
+PASS  base_inc_s123 hard_split
+PASS  base_inc_s123 joplin
+PASS  base_inc_s123 acl_icwsm
+PASS  base_inc_s123 heldout_dedup
+PASS  base_inc_s123 late fusion
+PASS  base_inc_s123 log has no FATAL  [0]
+PASS  base_inc_s123 no P2 shortcut dropout
+PASS  base_inc_s123 text encoder = base
+PASS  base_inc_s123 image encoder = inc
+PASS  base_inc_s456 hard_split
+PASS  base_inc_s456 joplin
+PASS  base_inc_s456 acl_icwsm
+PASS  base_inc_s456 heldout_dedup
+PASS  base_inc_s456 late fusion
+PASS  base_inc_s456 log has no FATAL  [0]
+PASS  base_inc_s456 no P2 shortcut dropout
+PASS  base_inc_s456 text encoder = base
+PASS  base_inc_s456 image encoder = inc
+PASS  tapt_in1k_s42 hard_split
+PASS  tapt_in1k_s42 joplin
+PASS  tapt_in1k_s42 acl_icwsm
+PASS  tapt_in1k_s42 heldout_dedup
+PASS  tapt_in1k_s42 log has no FATAL  [0]
+PASS  tapt_in1k_s42 no P2 shortcut dropout
+PASS  tapt_in1k_s42 text encoder = tapt
+PASS  tapt_in1k_s42 image encoder = in1k
+PASS  tapt_in1k_s123 hard_split
+PASS  tapt_in1k_s123 joplin
+PASS  tapt_in1k_s123 acl_icwsm
+PASS  tapt_in1k_s123 heldout_dedup
+PASS  tapt_in1k_s123 log has no FATAL  [0]
+PASS  tapt_in1k_s123 no P2 shortcut dropout
+PASS  tapt_in1k_s123 text encoder = tapt
+PASS  tapt_in1k_s123 image encoder = in1k
+PASS  tapt_in1k_s456 hard_split
+PASS  tapt_in1k_s456 joplin
+PASS  tapt_in1k_s456 acl_icwsm
+PASS  tapt_in1k_s456 heldout_dedup
+PASS  tapt_in1k_s456 log has no FATAL  [0]
+PASS  tapt_in1k_s456 no P2 shortcut dropout
+PASS  tapt_in1k_s456 text encoder = tapt
+PASS  tapt_in1k_s456 image encoder = in1k
+PASS  base_in1k_s42 hard_split
+PASS  base_in1k_s42 joplin
+PASS  base_in1k_s42 acl_icwsm
+PASS  base_in1k_s42 heldout_dedup
+PASS  base_in1k_s42 log has no FATAL  [0]
+PASS  base_in1k_s42 no P2 shortcut dropout
+PASS  base_in1k_s42 text encoder = base
+PASS  base_in1k_s42 image encoder = in1k
+PASS  base_in1k_s123 hard_split
+PASS  base_in1k_s123 joplin
+PASS  base_in1k_s123 acl_icwsm
+PASS  base_in1k_s123 heldout_dedup
+PASS  base_in1k_s123 log has no FATAL  [0]
+PASS  base_in1k_s123 no P2 shortcut dropout
+PASS  base_in1k_s123 text encoder = base
+PASS  base_in1k_s123 image encoder = in1k
+PASS  base_in1k_s456 hard_split
+PASS  base_in1k_s456 joplin
+PASS  base_in1k_s456 acl_icwsm
+PASS  base_in1k_s456 heldout_dedup
+PASS  base_in1k_s456 log has no FATAL  [0]
+PASS  base_in1k_s456 no P2 shortcut dropout
+PASS  base_in1k_s456 text encoder = base
+PASS  base_in1k_s456 image encoder = in1k
+PASS  leak_inc_s42 hard_split
+PASS  leak_inc_s42 joplin
+PASS  leak_inc_s42 acl_icwsm
+PASS  leak_inc_s42 heldout_dedup
+PASS  leak_inc_s42 late fusion
+PASS  leak_inc_s42 log has no FATAL  [0]
+PASS  leak_inc_s42 no P2 shortcut dropout
+PASS  leak_inc_s42 text encoder = leak
+PASS  leak_inc_s42 image encoder = inc
+PASS  leakage: main test tweet-id overlap 0  [0]
+PASS  leakage: main test exact-text overlap 0  [0]
+PASS  leakage: main test identical images 0  [0]
+PASS  loeo hurricane_harvey_inc
+PASS  loeo late hurricane_harvey_inc
+PASS  loeo hurricane_harvey_in1k
+PASS  loeo late hurricane_harvey_in1k
+PASS  loeo hurricane_irma_inc
+PASS  loeo late hurricane_irma_inc
+PASS  loeo hurricane_irma_in1k
+PASS  loeo late hurricane_irma_in1k
+PASS  loeo hurricane_maria_inc
+PASS  loeo late hurricane_maria_inc
+PASS  loeo hurricane_maria_in1k
+PASS  loeo late hurricane_maria_in1k
+PASS  loeo mexico_earthquake_inc
+PASS  loeo late mexico_earthquake_inc
+PASS  loeo mexico_earthquake_in1k
+PASS  loeo late mexico_earthquake_in1k
+PASS  loeo iraq_iran_earthquake_inc
+PASS  loeo late iraq_iran_earthquake_inc
+PASS  loeo iraq_iran_earthquake_in1k
+PASS  loeo late iraq_iran_earthquake_in1k
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_inc
+PASS  loeo late ACL_ICWSM_Nepal_Earthquake_inc
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_in1k
+PASS  loeo late ACL_ICWSM_Nepal_Earthquake_in1k
+PASS  loeo srilanka_floods_inc
+PASS  loeo late srilanka_floods_inc
+PASS  loeo srilanka_floods_in1k
+PASS  loeo late srilanka_floods_in1k
+PASS  loeo ACL_ICWSM_Queensland_Floods_inc
+PASS  loeo late ACL_ICWSM_Queensland_Floods_inc
+PASS  loeo ACL_ICWSM_Queensland_Floods_in1k
+PASS  loeo late ACL_ICWSM_Queensland_Floods_in1k
+PASS  zero-shot wildfire
+PASS  loeo hurricane_harvey_inc text encoder = base
+PASS  loeo hurricane_harvey_inc image encoder = inc
+PASS  loeo hurricane_harvey_in1k text encoder = base
+PASS  loeo hurricane_harvey_in1k image encoder = in1k
+PASS  loeo hurricane_irma_inc text encoder = base
+PASS  loeo hurricane_irma_inc image encoder = inc
+PASS  loeo hurricane_irma_in1k text encoder = base
+PASS  loeo hurricane_irma_in1k image encoder = in1k
+PASS  loeo hurricane_maria_inc text encoder = base
+PASS  loeo hurricane_maria_inc image encoder = inc
+PASS  loeo hurricane_maria_in1k text encoder = base
+PASS  loeo hurricane_maria_in1k image encoder = in1k
+PASS  loeo mexico_earthquake_inc text encoder = base
+PASS  loeo mexico_earthquake_inc image encoder = inc
+PASS  loeo mexico_earthquake_in1k text encoder = base
+PASS  loeo mexico_earthquake_in1k image encoder = in1k
+PASS  loeo iraq_iran_earthquake_inc text encoder = base
+PASS  loeo iraq_iran_earthquake_inc image encoder = inc
+PASS  loeo iraq_iran_earthquake_in1k text encoder = base
+PASS  loeo iraq_iran_earthquake_in1k image encoder = in1k
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_inc text encoder = base
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_inc image encoder = inc
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_in1k text encoder = base
+PASS  loeo ACL_ICWSM_Nepal_Earthquake_in1k image encoder = in1k
+PASS  loeo srilanka_floods_inc text encoder = base
+PASS  loeo srilanka_floods_inc image encoder = inc
+PASS  loeo srilanka_floods_in1k text encoder = base
+PASS  loeo srilanka_floods_in1k image encoder = in1k
+PASS  loeo ACL_ICWSM_Queensland_Floods_inc text encoder = base
+PASS  loeo ACL_ICWSM_Queensland_Floods_inc image encoder = inc
+PASS  loeo ACL_ICWSM_Queensland_Floods_in1k text encoder = base
+PASS  loeo ACL_ICWSM_Queensland_Floods_in1k image encoder = in1k
+PASS  loeo california_wildfires_zs_inc text encoder = base
+PASS  loeo california_wildfires_zs_inc image encoder = inc
+PASS  late fusion base_inc_s123.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion base_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion base_inc_s456.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion leak_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion tapt_inc_s123.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion tapt_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion tapt_inc_s456.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion ACL_ICWSM_Nepal_Earthquake_in1k_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion ACL_ICWSM_Nepal_Earthquake_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion ACL_ICWSM_Queensland_Floods_in1k_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion ACL_ICWSM_Queensland_Floods_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion california_wildfires_zs_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion hurricane_harvey_in1k_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion hurricane_harvey_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion hurricane_irma_in1k_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion hurricane_irma_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion hurricane_maria_in1k_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion hurricane_maria_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion iraq_iran_earthquake_in1k_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion iraq_iran_earthquake_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion mexico_earthquake_in1k_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion mexico_earthquake_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion srilanka_floods_in1k_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  late fusion srilanka_floods_inc_s42.json uses clean5 head  [models/domain/efficientnet_b0_incidents1m_clean5.full.pt]
+PASS  loeo hurricane_harvey: no text/photo leak  [text near-dups 0, photo dups 0]
+PASS  loeo hurricane_irma: no text/photo leak  [text near-dups 0, photo dups 0]
+PASS  loeo hurricane_maria: no text/photo leak  [text near-dups 0, photo dups 0]
+PASS  loeo mexico_earthquake: no text/photo leak  [text near-dups 0, photo dups 0]
+PASS  loeo iraq_iran_earthquake: no text/photo leak  [text near-dups 0, photo dups 0]
+PASS  loeo ACL_ICWSM_Nepal_Earthquake: no text/photo leak  [text near-dups 0, photo dups 0]
+PASS  loeo srilanka_floods: no text/photo leak  [text near-dups 0, photo dups 0]
+PASS  loeo ACL_ICWSM_Queensland_Floods: no text/photo leak  [text near-dups 0, photo dups 0]
+PASS  loeo california_wildfires_zs: no text/photo leak  [text near-dups 0, photo dups 0]
+PASS  tapt_inc_s42 text-only original acc plausible (0.80-1.0)  [0.9923]
+PASS  tapt_inc_s123 text-only original acc plausible (0.80-1.0)  [0.993]
+PASS  tapt_inc_s456 text-only original acc plausible (0.80-1.0)  [0.9942]
+PASS  base_inc_s42 text-only original acc plausible (0.80-1.0)  [0.9658]
+PASS  base_inc_s123 text-only original acc plausible (0.80-1.0)  [0.9445]
+PASS  base_inc_s456 text-only original acc plausible (0.80-1.0)  [0.956]
+PASS  tapt_in1k_s42 text-only original acc plausible (0.80-1.0)  [0.9916]
+PASS  tapt_in1k_s123 text-only original acc plausible (0.80-1.0)  [0.9811]
+PASS  tapt_in1k_s456 text-only original acc plausible (0.80-1.0)  [0.992]
+PASS  base_in1k_s42 text-only original acc plausible (0.80-1.0)  [0.9542]
+PASS  base_in1k_s123 text-only original acc plausible (0.80-1.0)  [0.9595]
+PASS  base_in1k_s456 text-only original acc plausible (0.80-1.0)  [0.9284]
+PASS  leak_inc_s42 text-only original acc plausible (0.80-1.0)  [0.996]
+
+ALL PASS

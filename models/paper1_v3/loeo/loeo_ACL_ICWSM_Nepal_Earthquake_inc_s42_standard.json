@@ -1,0 +1,164 @@
+{
+  "model": "fusion_distilbert_efficientnet_b0",
+  "strategy": "concat",
+  "accuracy": 0.2772,
+  "f1_weighted": 0.4341,
+  "f1_macro": 0.0868,
+  "precision": 1.0,
+  "recall": 0.2772,
+  "num_samples": 3867,
+  "samples_with_image": 0,
+  "samples_text_only": 3867,
+  "per_class_metrics": {
+    "earthquake": {
+      "precision": 1.0,
+      "recall": 0.2772,
+      "f1": 0.4341
+    },
+    "flood": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "wildfire": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "hurricane": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "tornado": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1072,
+      2653,
+      3,
+      2,
+      137
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "class_names": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "training_history": {
+    "phase1": [
+      {
+        "epoch": 1,
+        "train_loss": 0.4017,
+        "val_f1": 0.9457
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.2728,
+        "val_f1": 0.9538
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.2231,
+        "val_f1": 0.9618
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.1999,
+        "val_f1": 0.9618
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.1912,
+        "val_f1": 0.9621
+      }
+    ],
+    "phase2": [
+      {
+        "epoch": 1,
+        "train_loss": 0.1171,
+        "val_f1": 0.9887
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0673,
+        "val_f1": 0.9937
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.046,
+        "val_f1": 0.9896
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0216,
+        "val_f1": 0.9925
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0172,
+        "val_f1": 0.9937
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.01,
+        "val_f1": 0.9933
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.006,
+        "val_f1": 0.995
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.0042,
+        "val_f1": 0.995
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.0031,
+        "val_f1": 0.9946
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.0009,
+        "val_f1": 0.9946
+      }
+    ]
+  }
+}

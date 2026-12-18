@@ -1,0 +1,527 @@
+{
+  "config": {
+    "disaster_tokens_stripped": [
+      "earthquake",
+      "earthquakes",
+      "quake",
+      "quakes",
+      "tremor",
+      "tremors",
+      "seismic",
+      "aftershock",
+      "aftershocks",
+      "flood",
+      "flooding",
+      "flooded",
+      "floods",
+      "inundation",
+      "floodwater",
+      "floodwaters",
+      "wildfire",
+      "wildfires",
+      "bushfire",
+      "bushfires",
+      "forest fire",
+      "forest fires",
+      "brush fire",
+      "brush fires",
+      "hurricane",
+      "hurricanes",
+      "cyclone",
+      "cyclones",
+      "typhoon",
+      "typhoons",
+      "tropical storm",
+      "tropical storms",
+      "tornado",
+      "tornadoes",
+      "twister",
+      "twisters",
+      "funnel cloud",
+      "funnel clouds",
+      "supercell",
+      "supercells"
+    ],
+    "event_tokens_stripped": [
+      "harvey",
+      "irma",
+      "maria",
+      "houston",
+      "florida",
+      "puerto rico",
+      "texas",
+      "miami",
+      "tampa",
+      "keys",
+      "mexico",
+      "mexico city",
+      "oaxaca",
+      "puebla",
+      "iraq",
+      "iran",
+      "kermanshah",
+      "california",
+      "napa",
+      "sonoma",
+      "santa rosa",
+      "ventura",
+      "srilanka",
+      "sri lanka",
+      "colombo",
+      "ceylon",
+      "joplin",
+      "missouri",
+      "mo tornado",
+      "joplin mo"
+    ],
+    "max_samples": null,
+    "seed": 42
+  },
+  "num_test_samples": 1014,
+  "num_with_image": 1014,
+  "num_text_only": 0,
+  "disaster_classes": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "results": {
+    "text_only_original": {
+      "accuracy": 0.1893,
+      "f1_weighted": 0.3184,
+      "f1_macro": 0.0637,
+      "precision": 1.0,
+      "recall": 0.1893,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 1.0,
+          "recall": 0.1893,
+          "f1": 0.3184
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          425,
+          192,
+          68,
+          307,
+          22
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_original": {
+      "accuracy": 0.0039,
+      "f1_weighted": 0.0079,
+      "f1_macro": 0.002,
+      "precision": 1.0,
+      "recall": 0.0039,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 1.0,
+          "recall": 0.0039,
+          "f1": 0.0079
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          64,
+          4,
+          47,
+          899
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane"
+      ]
+    },
+    "text_only_stripped": {
+      "accuracy": 0.0868,
+      "f1_weighted": 0.1597,
+      "f1_macro": 0.0319,
+      "precision": 1.0,
+      "recall": 0.0868,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 1.0,
+          "recall": 0.0868,
+          "f1": 0.1597
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          510,
+          88,
+          72,
+          321,
+          23
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_stripped": {
+      "accuracy": 0.001,
+      "f1_weighted": 0.002,
+      "f1_macro": 0.0005,
+      "precision": 1.0,
+      "recall": 0.001,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 1.0,
+          "recall": 0.001,
+          "f1": 0.002
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          122,
+          1,
+          52,
+          839
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane"
+      ]
+    }
+  },
+  "deltas": {
+    "accuracy_drop_from_stripping_text": 0.1025,
+    "image_branch_contribution_original": -0.1854,
+    "image_branch_contribution_stripped": -0.0858
+  },
+  "qualitative_examples": [
+    {
+      "original_text": "sri lanka president maithripala sirisena blames lack of prevention for flood disaster - URL URL",
+      "stripped_text": "president maithripala sirisena blames lack of prevention for disaster - URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "flood death rate increases in sri lanka has been published on liveonchennai - URL URL",
+      "stripped_text": "death rate increases in has been published on liveonchennai - URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "srilanka appreciates china's assistance for flood relief. URL URL",
+      "stripped_text": "appreciates china's assistance for relief. URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "USER agency deploys rapid assessment teams to flood-hit southern and central sri\u00e2 URL URL",
+      "stripped_text": "USER agency deploys rapid assessment teams to -hit southern and central sri\u00e2 URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "cyclone mora : 4 killed in manipur, 140 houses destroyed in mizoram :: URL URL",
+      "stripped_text": "mora : 4 killed in manipur, 140 houses destroyed in mizoram :: URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "cyclone mora : 4 killed in manipur, 140 houses destroyed in mizoram :: URL URL",
+      "stripped_text": "mora : 4 killed in manipur, 140 houses destroyed in mizoram :: URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "cyclone mora : 4 killed in manipur, 140 houses destroyed in mizoram :: URL URL",
+      "stripped_text": "mora : 4 killed in manipur, 140 houses destroyed in mizoram :: URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "chinese companies continue assisting srilanka flood victims photos: xinhua URL URL",
+      "stripped_text": "chinese companies continue assisting victims photos: xinhua URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "chinese companies continue assisting srilanka flood victims photos: xinhua URL URL",
+      "stripped_text": "chinese companies continue assisting victims photos: xinhua URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "chinese companies continue assisting srilanka flood victims photos: xinhua URL URL",
+      "stripped_text": "chinese companies continue assisting victims photos: xinhua URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "\u00e11 2 7 throwbackpic USER with ashley mora 'miss new mexico usa' at USER last month in las vegas may 14, 2017 URL",
+      "stripped_text": "\u00e11 2 7 throwbackpic USER with ashley mora 'miss new usa' at USER last month in las vegas may 14, 2017 URL",
+      "true_label": "flood",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "hurricane",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "women at work in chittagong, bangladesh. repairing roads after cyclone mora ravaged the region URL",
+      "stripped_text": "women at work in chittagong, bangladesh. repairing roads after mora ravaged the region URL",
+      "true_label": "flood",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "sri lanka tea farmers struggle after devastating floods URL lka srilanka URL",
+      "stripped_text": "tea farmers struggle after devastating URL lka URL",
+      "true_label": "flood",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "india, srilanka have religious relationships. indian_navy playing vital role, to help in fighting flood. \u00e0 \u0153\u00e0 \u00e0 1\u00e0 \u00e0 \u00e0 ! URL",
+      "stripped_text": "india, have religious relationships. indian_navy playing vital role, to help in fighting . \u00e0 \u0153\u00e0 \u00e0 1\u00e0 \u00e0 \u00e0 ! URL",
+      "true_label": "flood",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "india, srilanka have religious relationships. indian_navy playing vital role, to help in fighting flood. \u00e0 \u0153\u00e0 \u00e0 1\u00e0 \u00e0 \u00e0 ! URL",
+      "stripped_text": "india, have religious relationships. indian_navy playing vital role, to help in fighting . \u00e0 \u0153\u00e0 \u00e0 1\u00e0 \u00e0 \u00e0 ! URL",
+      "true_label": "flood",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    }
+  ]
+}

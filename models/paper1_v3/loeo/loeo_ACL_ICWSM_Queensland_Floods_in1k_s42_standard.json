@@ -1,0 +1,138 @@
+{
+  "model": "fusion_distilbert_efficientnet_b0",
+  "strategy": "concat",
+  "accuracy": 0.0129,
+  "f1_weighted": 0.0255,
+  "f1_macro": 0.0064,
+  "precision": 1.0,
+  "recall": 0.0129,
+  "num_samples": 3787,
+  "samples_with_image": 0,
+  "samples_text_only": 3787,
+  "per_class_metrics": {
+    "earthquake": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "flood": {
+      "precision": 1.0,
+      "recall": 0.0129,
+      "f1": 0.0255
+    },
+    "wildfire": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "tornado": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      871,
+      49,
+      5,
+      2862
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "class_names": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "training_history": {
+    "phase1": [
+      {
+        "epoch": 1,
+        "train_loss": 0.4718,
+        "val_f1": 0.9477
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.3197,
+        "val_f1": 0.9571
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.279,
+        "val_f1": 0.965
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.2485,
+        "val_f1": 0.9667
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.2228,
+        "val_f1": 0.9639
+      }
+    ],
+    "phase2": [
+      {
+        "epoch": 1,
+        "train_loss": 0.1477,
+        "val_f1": 0.99
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0701,
+        "val_f1": 0.9933
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.043,
+        "val_f1": 0.9958
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0176,
+        "val_f1": 0.9946
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0178,
+        "val_f1": 0.9954
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0064,
+        "val_f1": 0.9946
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.0047,
+        "val_f1": 0.995
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.0016,
+        "val_f1": 0.995
+      }
+    ]
+  }
+}

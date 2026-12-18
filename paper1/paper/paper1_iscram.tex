@@ -1,0 +1,43 @@
+% Paper 1 -- ISCRAM 2027 CoRe submission (anonymous). Template: iscram.cls (ISCRAM 2027 LaTeX kit).
+% Text lives in abstract.tex and content.tex, shared with paper1_ieee.tex. Numbers: p1_numbers.tex.
+% Build: pdflatex paper1_iscram && biber paper1_iscram && pdflatex paper1_iscram && pdflatex paper1_iscram
+\documentclass{iscram}
+\iscramset{
+  anonymous=true,  % <-- set false for camera-ready (author block below is then printed)
+  title={Do Multimodal Crisis Classifiers Generalize to Unseen Disasters? Keyword Shortcuts, Modality Shortcuts, and Late Fusion},
+  short title={Do Multimodal Crisis Classifiers Generalize to Unseen Disasters?},
+  footer/line 1={\emph{CoRe Paper} -- \emph{Social Sensing and Social Media for Crisis Management}},
+  author={full name={Ayush Mishra}, affiliation={Manipal Institute of Technology, MAHE}},
+  author={full name={U. Shivani Sri Varshini}, affiliation={Manipal Institute of Technology, MAHE}},
+  author={full name={G. Pradeep Reddy}, affiliation={Manipal Institute of Technology, MAHE}},
+}
+\addbibresource{paper1.bib}
+\newcommand{\secref}[1]{the section ``\nameref{#1}''}
+\newcommand{\Secref}[1]{The section ``\nameref{#1}''}
+\input{p1_macros}
+\input{p1_numbers}  % all result numbers (auto-generated)
+\newcommand{\fitwidth}{\linewidth}
+\newenvironment{widetable}{\begin{table}[htbp]}{\end{table}}
+\newenvironment{widefigure}{\begin{figure}[htbp]}{\end{figure}}
+\newenvironment{colfigure}{\begin{figure}[htbp]}{\end{figure}}  % single-column figure
+\newcommand{\figvar}{_1col}  % data-figure variant for this layout
+\newcommand{\colfigwidth}{0.85\linewidth}
+
+\begin{document}
+
+\maketitle
+
+\abstract{\input{abstract}}
+
+\keywords{crisis informatics, multimodal classification, shortcut learning, generalization to unseen events, social media, evaluation}
+
+\input{content}
+
+% Required by ISCRAM 2027 (ACM Policy on Authorship). Kept in the anonymous
+% submission because acknowledgements are removed for double-blind review.
+\section*{Declaration of Generative AI Use}
+\input{ai_declaration}
+
+\printbibliography
+
+\end{document}

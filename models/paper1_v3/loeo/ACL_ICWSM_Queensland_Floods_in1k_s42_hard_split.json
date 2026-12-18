@@ -1,0 +1,493 @@
+{
+  "config": {
+    "disaster_tokens_stripped": [
+      "earthquake",
+      "earthquakes",
+      "quake",
+      "quakes",
+      "tremor",
+      "tremors",
+      "seismic",
+      "aftershock",
+      "aftershocks",
+      "flood",
+      "flooding",
+      "flooded",
+      "floods",
+      "inundation",
+      "floodwater",
+      "floodwaters",
+      "wildfire",
+      "wildfires",
+      "bushfire",
+      "bushfires",
+      "forest fire",
+      "forest fires",
+      "brush fire",
+      "brush fires",
+      "hurricane",
+      "hurricanes",
+      "cyclone",
+      "cyclones",
+      "typhoon",
+      "typhoons",
+      "tropical storm",
+      "tropical storms",
+      "tornado",
+      "tornadoes",
+      "twister",
+      "twisters",
+      "funnel cloud",
+      "funnel clouds",
+      "supercell",
+      "supercells"
+    ],
+    "event_tokens_stripped": [
+      "harvey",
+      "irma",
+      "maria",
+      "houston",
+      "florida",
+      "puerto rico",
+      "texas",
+      "miami",
+      "tampa",
+      "keys",
+      "mexico",
+      "mexico city",
+      "oaxaca",
+      "puebla",
+      "iraq",
+      "iran",
+      "kermanshah",
+      "california",
+      "napa",
+      "sonoma",
+      "santa rosa",
+      "ventura",
+      "srilanka",
+      "sri lanka",
+      "colombo",
+      "ceylon",
+      "joplin",
+      "missouri",
+      "mo tornado",
+      "joplin mo"
+    ],
+    "max_samples": null,
+    "seed": 42
+  },
+  "num_test_samples": 3787,
+  "num_with_image": 0,
+  "num_text_only": 3787,
+  "disaster_classes": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "results": {
+    "text_only_original": {
+      "accuracy": 0.0129,
+      "f1_weighted": 0.0255,
+      "f1_macro": 0.0064,
+      "precision": 1.0,
+      "recall": 0.0129,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 1.0,
+          "recall": 0.0129,
+          "f1": 0.0255
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          871,
+          49,
+          5,
+          2862
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "tornado"
+      ]
+    },
+    "fusion_original": {
+      "accuracy": 0.0129,
+      "f1_weighted": 0.0255,
+      "f1_macro": 0.0064,
+      "precision": 1.0,
+      "recall": 0.0129,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 1.0,
+          "recall": 0.0129,
+          "f1": 0.0255
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          871,
+          49,
+          5,
+          2862
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "tornado"
+      ]
+    },
+    "text_only_stripped": {
+      "accuracy": 0.0026,
+      "f1_weighted": 0.0053,
+      "f1_macro": 0.0013,
+      "precision": 1.0,
+      "recall": 0.0026,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 1.0,
+          "recall": 0.0026,
+          "f1": 0.0053
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2086,
+          10,
+          29,
+          1662
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "tornado"
+      ]
+    },
+    "fusion_stripped": {
+      "accuracy": 0.0026,
+      "f1_weighted": 0.0053,
+      "f1_macro": 0.0013,
+      "precision": 1.0,
+      "recall": 0.0026,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 1.0,
+          "recall": 0.0026,
+          "f1": 0.0053
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2086,
+          10,
+          29,
+          1662
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "tornado"
+      ]
+    }
+  },
+  "deltas": {
+    "accuracy_drop_from_stripping_text": 0.0103,
+    "image_branch_contribution_original": 0.0,
+    "image_branch_contribution_stripped": 0.0
+  },
+  "qualitative_examples": [
+    {
+      "original_text": "#Julia #Gillard goes to show support to flood victims and gets #flamed and when she defends herself casually, flamed. #doyourbest #Australia",
+      "stripped_text": "#Julia #Gillard goes to show support to victims and gets #flamed and when she defends herself casually, flamed. #doyourbest #Australia",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "wildfire",
+      "fusion_stripped_pred": "wildfire",
+      "image_used": false
+    },
+    {
+      "original_text": "\u201cMy money\u2019s on Queensland\u201d - to sink, presumably. Pun totally not intended with current flood crisis. #mkr",
+      "stripped_text": "\u201cMy money\u2019s on Queensland\u201d - to sink, presumably. Pun totally not intended with current crisis. #mkr",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "qld flood: Queensland flood crisis reaches new heights - ABC News (Australian Broadcasting Corporation)\\qld floo... http://t.co/wgEgL3WT",
+      "stripped_text": "qld : Queensland crisis reaches new heights - ABC News (Australian Broadcasting Corporation)\\qld floo... http://t.co/wgEgL3WT",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "(N)  VIDEO In Australia Blackhawk helicopters are airlifting about 600 flood-affected Bundaberg residents to... http://t.co/wJRt7Sdz",
+      "stripped_text": "(N) VIDEO In Australia Blackhawk helicopters are airlifting about 600 -affected Bundaberg residents to... http://t.co/wJRt7Sdz",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "i think the flood down in australia just took over my timeline cough cough",
+      "stripped_text": "i think the down in australia just took over my timeline cough cough",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "Grafton faces record flood, evacuations: Sky News Australia Grafton faces record flood, evacuations SBS ... Defence... http://t.co/9PG8oG02",
+      "stripped_text": "Grafton faces record , evacuations: Sky News Australia Grafton faces record , evacuations SBS ... Defence... http://t.co/9PG8oG02",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "RT @AustraliaNews_: This Bundaberg flood 'more devastating': 6:18 PM http://t.co/HjsM00Vh #australia",
+      "stripped_text": "RT @AustraliaNews_: This Bundaberg 'more devastating': 6:18 PM http://t.co/HjsM00Vh #australia",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "This Bundaberg flood 'more devastating': 6:18 PM http://t.co/HjsM00Vh #australia",
+      "stripped_text": "This Bundaberg 'more devastating': 6:18 PM http://t.co/HjsM00Vh #australia",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "Flash Flood - Australia, State of Queensland, [Bundaberg, Ipswich, Lockyer Valley and Brisbane] http://t.co/jZCOoMWv",
+      "stripped_text": "Flash - Australia, State of Queensland, [Bundaberg, Ipswich, Lockyer Valley and Brisbane] http://t.co/jZCOoMWv",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "Thousands isolated as flood threat continues - Radio Australia http://t.co/hnFnFUwf",
+      "stripped_text": "Thousands isolated as threat continues - Radio Australia http://t.co/hnFnFUwf",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "Queensland Flood Assistance, January 2013\\\\The Australian Government Disaster Recovery Payment (AGDRP) is... http://t.co/g8iwDbbH",
+      "stripped_text": "Queensland Assistance, January 2013\\\\The Australian Government Disaster Recovery Payment (AGDRP) is... http://t.co/g8iwDbbH",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "ONLY in AUSTRALIA  could u have one half of the nation on fire.And the other part in a flood..omg.",
+      "stripped_text": "ONLY in AUSTRALIA could u have one half of the nation on fire.And the other part in a ..omg.",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "wildfire",
+      "fusion_stripped_pred": "wildfire",
+      "image_used": false
+    },
+    {
+      "original_text": "Queensland flood toll rises to six - Herald Sun: Sydney Morning HeraldQueensland flood toll rises to sixHerald S... http://t.co/UJaVmQ3l",
+      "stripped_text": "Queensland toll rises to six - Herald Sun: Sydney Morning HeraldQueensland toll rises to sixHerald S... http://t.co/UJaVmQ3l",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "Queensland flood toll rises to six - Herald Sun: Sydney Morning HeraldQueensland flood toll rises to sixHerald S... http://t.co/gsL70qRX",
+      "stripped_text": "Queensland toll rises to six - Herald Sun: Sydney Morning HeraldQueensland toll rises to sixHerald S... http://t.co/gsL70qRX",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "Queensland flood toll rises to six - Herald Sun: Sydney Morning HeraldQueensland flood toll rises to sixHerald S... http://t.co/hxMKKnn4",
+      "stripped_text": "Queensland toll rises to six - Herald Sun: Sydney Morning HeraldQueensland toll rises to sixHerald S... http://t.co/hxMKKnn4",
+      "true_label": "flood",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    }
+  ]
+}

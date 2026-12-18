@@ -1,0 +1,30 @@
+{
+  "note": "v2 4-class folder; positive = annotated 1 for a tag mapped to the folder class; negative = class tags present but all annotated 0 (confirmed NOT that incident)",
+  "per_class": {
+    "earthquake": {
+      "positive": 9845,
+      "negative": 6679,
+      "negative_share": 0.4041999515855725
+    },
+    "flood": {
+      "positive": 19808,
+      "negative": 25625,
+      "negative_share": 0.5640173442211608
+    },
+    "hurricane": {
+      "negative": 25655,
+      "positive": 11203,
+      "negative_share": 0.6960497042704433
+    },
+    "wildfire": {
+      "negative": 34228,
+      "positive": 27079,
+      "negative_share": 0.5583049243968878
+    }
+  },
+  "total": {
+    "positive": 67935,
+    "negative": 92187
+  },
+  "negative_share": 0.5757297560610035
+}

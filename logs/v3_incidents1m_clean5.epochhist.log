@@ -1,0 +1,8 @@
+01:36:53 INFO Epoch  3/10 | train_loss=1.5992 | val_loss=1.4566 | acc=0.5933 | f1_macro=0.5330
+01:41:55 INFO Epoch  4/10 | train_loss=0.9589 | val_loss=0.7087 | acc=0.7854 | f1_macro=0.7409
+01:47:20 INFO Epoch  5/10 | train_loss=0.5931 | val_loss=0.5742 | acc=0.8249 | f1_macro=0.7969
+01:52:43 INFO Epoch  6/10 | train_loss=0.4750 | val_loss=0.5126 | acc=0.8404 | f1_macro=0.8129
+01:57:51 INFO Epoch  7/10 | train_loss=0.4120 | val_loss=0.4877 | acc=0.8498 | f1_macro=0.8267
+02:02:54 INFO Epoch  8/10 | train_loss=0.3754 | val_loss=0.4770 | acc=0.8530 | f1_macro=0.8306
+02:08:01 INFO Epoch  9/10 | train_loss=0.3636 | val_loss=0.4690 | acc=0.8557 | f1_macro=0.8313
+02:12:59 INFO Epoch 10/10 | train_loss=0.3562 | val_loss=0.4695 | acc=0.8565 | f1_macro=0.8337

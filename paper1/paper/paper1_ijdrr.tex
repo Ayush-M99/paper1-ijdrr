@@ -1,0 +1,59 @@
+% Paper 1 -- Elsevier elsarticle format for the International Journal of Disaster Risk Reduction (IJDRR).
+% Text lives in abstract.tex and content.tex, shared with paper1_ieee.tex and paper1_iscram.tex. Numbers: p1_numbers.tex.
+% Highlights are also kept as a plain-text file (highlights_ijdrr.txt) for upload; keep both in sync.
+% Build: pdflatex paper1_ijdrr && biber paper1_ijdrr && pdflatex paper1_ijdrr && pdflatex paper1_ijdrr
+\documentclass[preprint,12pt,a4paper,nonatbib]{elsarticle}
+\usepackage[backend=biber, style=numeric-comp, sorting=none, maxbibnames=6, maxcitenames=2, giveninits=true, isbn=false, url=true]{biblatex}
+\addbibresource{paper1.bib}
+\usepackage{lineno}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}  % Times-style text and math, as in Elsevier's typeset journals
+\usepackage[hidelinks]{hyperref}
+\input{p1_macros}
+\input{p1_numbers}  % all result numbers (auto-generated)
+\newcommand{\fitwidth}{\linewidth}
+\newenvironment{widetable}{\begin{table}[!htbp]}{\end{table}}
+\newenvironment{widefigure}{\begin{figure}[!htbp]}{\end{figure}}
+\newenvironment{colfigure}{\begin{figure}[!htbp]}{\end{figure}}  % single-column figure
+\newcommand{\figvar}{_1col}  % data-figure variant for this layout
+\newcommand{\colfigwidth}{0.93\linewidth}
+
+\newcommand{\kwsep}{\sep}
+\journal{International Journal of Disaster Risk Reduction}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Do Multimodal Crisis Classifiers Generalize to Unseen Disasters? Keyword Shortcuts, Modality Shortcuts, and Late Fusion}
+
+\author[mit]{Ayush Mishra\corref{cor1}}
+\author[mit]{U. Shivani Sri Varshini}
+\author[mit]{G. Pradeep Reddy}
+\cortext[cor1]{Corresponding author. E-mail: \pending{corresponding author e-mail}}
+\affiliation[mit]{organization={Manipal Institute of Technology, Manipal Academy of Higher Education (MAHE)},
+            addressline={[TO FILL: full postal address -- street, city, PIN code]},
+            country={India}}
+
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+% Highlights are uploaded as a separate file (highlights_ijdrr.txt), as the IJDRR guide requires; not printed here.
+
+\begin{keyword}
+\input{keywords}
+\end{keyword}
+
+\end{frontmatter}
+
+\linenumbers
+
+\input{content}
+
+\input{backmatter}
+
+\printbibliography
+
+\end{document}

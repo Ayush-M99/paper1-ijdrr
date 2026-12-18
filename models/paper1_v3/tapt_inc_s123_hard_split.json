@@ -1,0 +1,561 @@
+{
+  "config": {
+    "disaster_tokens_stripped": [
+      "earthquake",
+      "earthquakes",
+      "quake",
+      "quakes",
+      "tremor",
+      "tremors",
+      "seismic",
+      "aftershock",
+      "aftershocks",
+      "flood",
+      "flooding",
+      "flooded",
+      "floods",
+      "inundation",
+      "floodwater",
+      "floodwaters",
+      "wildfire",
+      "wildfires",
+      "bushfire",
+      "bushfires",
+      "forest fire",
+      "forest fires",
+      "brush fire",
+      "brush fires",
+      "hurricane",
+      "hurricanes",
+      "cyclone",
+      "cyclones",
+      "typhoon",
+      "typhoons",
+      "tropical storm",
+      "tropical storms",
+      "tornado",
+      "tornadoes",
+      "twister",
+      "twisters",
+      "funnel cloud",
+      "funnel clouds",
+      "supercell",
+      "supercells"
+    ],
+    "event_tokens_stripped": [
+      "harvey",
+      "irma",
+      "maria",
+      "houston",
+      "florida",
+      "puerto rico",
+      "texas",
+      "miami",
+      "tampa",
+      "keys",
+      "mexico",
+      "mexico city",
+      "oaxaca",
+      "puebla",
+      "iraq",
+      "iran",
+      "kermanshah",
+      "california",
+      "napa",
+      "sonoma",
+      "santa rosa",
+      "ventura",
+      "srilanka",
+      "sri lanka",
+      "colombo",
+      "ceylon",
+      "joplin",
+      "missouri",
+      "mo tornado",
+      "joplin mo"
+    ],
+    "max_samples": null,
+    "seed": 42
+  },
+  "num_test_samples": 5726,
+  "num_with_image": 3601,
+  "num_text_only": 2125,
+  "disaster_classes": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "results": {
+    "text_only_original": {
+      "accuracy": 0.993,
+      "f1_weighted": 0.993,
+      "f1_macro": 0.9906,
+      "precision": 0.993,
+      "recall": 0.993,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.9878,
+          "recall": 0.9939,
+          "f1": 0.9908
+        },
+        "flood": {
+          "precision": 0.9974,
+          "recall": 0.9957,
+          "f1": 0.9966
+        },
+        "wildfire": {
+          "precision": 0.9775,
+          "recall": 0.9775,
+          "f1": 0.9775
+        },
+        "hurricane": {
+          "precision": 0.9959,
+          "recall": 0.9922,
+          "f1": 0.994
+        },
+        "tornado": {
+          "precision": 0.9879,
+          "recall": 1.0,
+          "f1": 0.9939
+        }
+      },
+      "confusion_matrix": [
+        [
+          1137,
+          1,
+          2,
+          4,
+          0
+        ],
+        [
+          0,
+          1170,
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          304,
+          5,
+          0
+        ],
+        [
+          12,
+          2,
+          4,
+          2666,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          409
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_original": {
+      "accuracy": 0.996,
+      "f1_weighted": 0.996,
+      "f1_macro": 0.9936,
+      "precision": 0.996,
+      "recall": 0.996,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.9982,
+          "recall": 0.9939,
+          "f1": 0.9961
+        },
+        "flood": {
+          "precision": 0.9983,
+          "recall": 0.9957,
+          "f1": 0.997
+        },
+        "wildfire": {
+          "precision": 0.9838,
+          "recall": 0.9743,
+          "f1": 0.979
+        },
+        "hurricane": {
+          "precision": 0.9952,
+          "recall": 0.9989,
+          "f1": 0.997
+        },
+        "tornado": {
+          "precision": 0.9976,
+          "recall": 1.0,
+          "f1": 0.9988
+        }
+      },
+      "confusion_matrix": [
+        [
+          1137,
+          1,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          1170,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          303,
+          7,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2684,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          409
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "text_only_stripped": {
+      "accuracy": 0.8353,
+      "f1_weighted": 0.8335,
+      "f1_macro": 0.7767,
+      "precision": 0.8365,
+      "recall": 0.8353,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.7904,
+          "recall": 0.8339,
+          "f1": 0.8116
+        },
+        "flood": {
+          "precision": 0.8199,
+          "recall": 0.9728,
+          "f1": 0.8898
+        },
+        "wildfire": {
+          "precision": 0.6374,
+          "recall": 0.5595,
+          "f1": 0.5959
+        },
+        "hurricane": {
+          "precision": 0.8944,
+          "recall": 0.8325,
+          "f1": 0.8624
+        },
+        "tornado": {
+          "precision": 0.7835,
+          "recall": 0.6724,
+          "f1": 0.7237
+        }
+      },
+      "confusion_matrix": [
+        [
+          954,
+          18,
+          11,
+          157,
+          4
+        ],
+        [
+          16,
+          1143,
+          1,
+          14,
+          1
+        ],
+        [
+          32,
+          5,
+          174,
+          93,
+          7
+        ],
+        [
+          134,
+          166,
+          86,
+          2237,
+          64
+        ],
+        [
+          71,
+          62,
+          1,
+          0,
+          275
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_stripped": {
+      "accuracy": 0.8825,
+      "f1_weighted": 0.88,
+      "f1_macro": 0.8342,
+      "precision": 0.8848,
+      "recall": 0.8825,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.8842,
+          "recall": 0.8077,
+          "f1": 0.8442
+        },
+        "flood": {
+          "precision": 0.8621,
+          "recall": 0.9787,
+          "f1": 0.9167
+        },
+        "wildfire": {
+          "precision": 0.7321,
+          "recall": 0.6592,
+          "f1": 0.6937
+        },
+        "hurricane": {
+          "precision": 0.8951,
+          "recall": 0.93,
+          "f1": 0.9122
+        },
+        "tornado": {
+          "precision": 1.0,
+          "recall": 0.6724,
+          "f1": 0.8041
+        }
+      },
+      "confusion_matrix": [
+        [
+          924,
+          18,
+          11,
+          191,
+          0
+        ],
+        [
+          6,
+          1150,
+          3,
+          16,
+          0
+        ],
+        [
+          13,
+          7,
+          205,
+          86,
+          0
+        ],
+        [
+          31,
+          97,
+          60,
+          2499,
+          0
+        ],
+        [
+          71,
+          62,
+          1,
+          0,
+          275
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    }
+  },
+  "deltas": {
+    "accuracy_drop_from_stripping_text": 0.1577,
+    "image_branch_contribution_original": 0.003,
+    "image_branch_contribution_stripped": 0.0472
+  },
+  "qualitative_examples": [
+    {
+      "original_text": "rt USER : alleged eucharistic miracle after earthquake in mexico. is it\u00e2 real? URL URL",
+      "stripped_text": "rt USER : alleged eucharistic miracle after in . is it\u00e2 real? URL URL",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "hurricane",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "world series starring native sons is a bright light for still darkened puerto rico URL URL",
+      "stripped_text": "world series starring native sons is a bright light for still darkened URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "wildfire",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "rt USER : miami beach mayor: irma is a \"nuclear hurricane\" URL URL",
+      "stripped_text": "rt USER : beach mayor: is a \"nuclear \" URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "wildfire",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "california cannabis farmer loses farmhouse, 2m in crops in wildfires URL URL",
+      "stripped_text": "cannabis farmer loses farmhouse, 2m in crops in URL URL",
+      "true_label": "wildfire",
+      "text_only_original_pred": "wildfire",
+      "fusion_original_pred": "wildfire",
+      "text_only_stripped_pred": "hurricane",
+      "fusion_stripped_pred": "wildfire",
+      "image_used": true
+    },
+    {
+      "original_text": "california wildfires force congress to consider funding reforms \u00e2 washington\u00e2 examiner URL URL",
+      "stripped_text": "force congress to consider funding reforms \u00e2 washington\u00e2 examiner URL URL",
+      "true_label": "wildfire",
+      "text_only_original_pred": "wildfire",
+      "fusion_original_pred": "wildfire",
+      "text_only_stripped_pred": "hurricane",
+      "fusion_stripped_pred": "wildfire",
+      "image_used": true
+    },
+    {
+      "original_text": "hurricane irma latest wrinkle in fhsaa football postseason format URL URL",
+      "stripped_text": "latest wrinkle in fhsaa football postseason format URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "'puravesi athwela' humanitarian train travels from jaffna with flood relief srilanka URL URL",
+      "stripped_text": "'puravesi athwela' humanitarian train travels from jaffna with relief URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "flood",
+      "image_used": true
+    },
+    {
+      "original_text": "'puravesi athwela' humanitarian train travels from jaffna with flood relief srilanka URL URL",
+      "stripped_text": "'puravesi athwela' humanitarian train travels from jaffna with relief URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "flood",
+      "image_used": true
+    },
+    {
+      "original_text": "'puravesi athwela' humanitarian train travels from jaffna with flood relief srilanka URL URL",
+      "stripped_text": "'puravesi athwela' humanitarian train travels from jaffna with relief URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "flood",
+      "image_used": true
+    },
+    {
+      "original_text": "'puravesi athwela' humanitarian train travels from jaffna with flood relief srilanka URL URL",
+      "stripped_text": "'puravesi athwela' humanitarian train travels from jaffna with relief URL URL",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "flood",
+      "image_used": true
+    },
+    {
+      "original_text": "by the numbers: how hermine, matthew and irma compare URL URL",
+      "stripped_text": "by the numbers: how hermine, matthew and compare URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "Another possible Tornado near Amherst",
+      "stripped_text": "Another possible near Amherst",
+      "true_label": "tornado",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "tornado",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "mutek mexico rescheduled to november following earthquake URL miles bowemom URL",
+      "stripped_text": "mutek rescheduled to november following URL miles bowemom URL",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "irma nfl : the placement on this drewbrees pass... incredible. o f o f o f gosaints nevsno URL v \u00e4 \u00e4 URL",
+      "stripped_text": "nfl : the placement on this drewbrees pass... incredible. o f o f o f gosaints nevsno URL v \u00e4 \u00e4 URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "wildfire",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "massive wildfires sweeping through parts of california have so far left 17 people dead. URL URL",
+      "stripped_text": "massive sweeping through parts of have so far left 17 people dead. URL URL",
+      "true_label": "wildfire",
+      "text_only_original_pred": "wildfire",
+      "fusion_original_pred": "wildfire",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "wildfire",
+      "image_used": true
+    }
+  ]
+}

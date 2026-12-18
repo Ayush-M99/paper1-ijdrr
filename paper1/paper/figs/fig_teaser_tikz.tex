@@ -1,0 +1,28 @@
+% Figure 1 (teaser). Real CrisisMMD test post; predictions from p1_example.tex (paper1/scripts/p1_example_post.py).
+% The struck-out words are exactly the words removed by the strict rule (\ExText vs \ExTextStripped).
+\linespread{1}\selectfont
+\begin{tikzpicture}[font=\small, >=Stealth,
+  inp/.style={rectangle, rounded corners=3pt, draw=black!25, fill=black!3, text width=4.7cm, align=left, inner sep=5pt, minimum height=1.55cm},
+  mdl/.style={rectangle, rounded corners=3pt, draw=black!45, fill=white, text width=2.55cm, align=center, inner sep=4pt, minimum height=1.0cm, font=\footnotesize},
+  pred/.style={rectangle, rounded corners=8pt, text width=2.45cm, align=center, inner sep=4pt, font=\footnotesize\bfseries},
+  ar/.style={->, thick, draw=black!55}]
+\node[draw=black!25, rounded corners=4pt, fill=white, inner sep=6pt, text width=5.4cm, align=left] (card) {%
+  {\footnotesize\color{black!55}CrisisMMD test post \textperiodcentered{} Mexico earthquake, 2017}\\[3pt]
+  \includegraphics[width=5.4cm]{figs/example_post.jpg}\\[4pt]
+  \ExText\\[4pt]
+  {\footnotesize\color{black!55}True class: \textbf{\color{black}earthquake}}};
+% three rows
+\node[inp, anchor=north west] (i1) at ($(card.north east)+(0.7,0)$) {\textbf{(a) Original text + photo}\\[2pt]{\footnotesize\color{black!70}standard evaluation}};
+\node[inp, below=0.35cm of i1] (i2) {\textbf{(b) Keywords stripped + photo}\\[2pt]{\footnotesize\color{black!70}his \sout{mexico city} apartment block was built only months ago. so why did it collapse so easily?}};
+\node[inp, below=0.35cm of i2] (i3) {\textbf{(c) Original text + photo}\\[2pt]{\footnotesize\color{black!70}the Mexico event was held out of training}};
+\node[mdl, right=0.5cm of i1] (m1) {Fusion model\\trained on all events};
+\node[mdl, right=0.5cm of i2] (m2) {same model};
+\node[mdl, right=0.5cm of i3] (m3) {Fusion model\\trained without Mexico};
+\node[pred, fill=cEarthquake!22, draw=cEarthquake, right=0.5cm of m1] (p1) {\ExMainFOTop{} \ExMainFOEarthquake\%\\[1pt]{\normalfont correct}};
+\node[pred, fill=cHurricane!25, draw=cHurricane!90!black, right=0.5cm of m2] (p2) {\ExMainFSTop{} \ExMainFSHurricane\%\\[1pt]{\normalfont wrong}};
+\node[pred, fill=cHurricane!25, draw=cHurricane!90!black, right=0.5cm of m3] (p3) {\ExLoeoFOTop{} \ExLoeoFOHurricane\%\\[1pt]{\normalfont wrong}};
+\foreach \k in {1,2,3} { \draw[ar] (i\k) -- (m\k); \draw[ar] (m\k) -- (p\k); }
+\draw[ar, black!30] (card.east |- i1) -- (i1.west);
+\draw[ar, black!30] (card.east |- i2) -- (i2.west);
+\draw[ar, black!30] (card.east |- i3) -- (i3.west);
+\end{tikzpicture}

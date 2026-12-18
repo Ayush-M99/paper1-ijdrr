@@ -1,0 +1,23 @@
+{
+  "Nepal Earthquake 2015": {
+    "disaster_type": "earthquake",
+    "n_samples": 1659,
+    "accuracy": 0.9994,
+    "f1_macro": 0.4998,
+    "predicted_distribution": {
+      "earthquake": 1658,
+      "tornado": 1
+    }
+  },
+  "Queensland Floods 2013": {
+    "disaster_type": "flood",
+    "n_samples": 1625,
+    "accuracy": 0.992,
+    "f1_macro": 0.332,
+    "predicted_distribution": {
+      "flood": 1612,
+      "tornado": 7,
+      "earthquake": 6
+    }
+  }
+}

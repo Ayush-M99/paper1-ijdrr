@@ -1,0 +1,128 @@
+{
+ "Original text|hurricane_harvey": {
+  "earthquake": 0.393154486586494,
+  "flood": 3.723404255319149,
+  "wildfire": 4.764107308048104,
+  "hurricane": 86.8177613320999,
+  "tornado": 4.301572617946346
+ },
+ "Original text|hurricane_irma": {
+  "earthquake": 1.8548202427295626,
+  "flood": 2.793679871765514,
+  "wildfire": 3.8928326081978475,
+  "hurricane": 91.45866727730707,
+  "tornado": 0.0
+ },
+ "Original text|hurricane_maria": {
+  "earthquake": 2.0689655172413794,
+  "flood": 0.6006674082313682,
+  "wildfire": 0.6896551724137931,
+  "hurricane": 96.64071190211347,
+  "tornado": 0.0
+ },
+ "Original text|mexico_earthquake": {
+  "earthquake": 43.350477590007344,
+  "flood": 0.14695077149155034,
+  "wildfire": 3.967670830271859,
+  "hurricane": 52.461425422483465,
+  "tornado": 0.07347538574577517
+ },
+ "Original text|iraq_iran_earthquake": {
+  "earthquake": 97.76632302405498,
+  "flood": 0.0,
+  "wildfire": 0.1718213058419244,
+  "hurricane": 2.0618556701030926,
+  "tornado": 0.0
+ },
+ "Original text|ACL_ICWSM_Nepal_Earthquake": {
+  "earthquake": 27.721748125161625,
+  "flood": 68.60615464184121,
+  "wildfire": 0.07757951900698215,
+  "hurricane": 0.05171967933798811,
+  "tornado": 3.542798034652185
+ },
+ "Original text|srilanka_floods": {
+  "earthquake": 6.31163708086785,
+  "flood": 0.39447731755424065,
+  "wildfire": 4.6351084812623276,
+  "hurricane": 88.65877712031558,
+  "tornado": 0.0
+ },
+ "Original text|ACL_ICWSM_Queensland_Floods": {
+  "earthquake": 31.89860047531027,
+  "flood": 11.169791391602852,
+  "wildfire": 1.9012410879324002,
+  "hurricane": 3.6440454185371007,
+  "tornado": 51.386321626617374
+ },
+ "Original text|california_wildfires_zs": {
+  "earthquake": 3.9820166987797045,
+  "flood": 12.973667308927425,
+  "wildfire": 0.0,
+  "hurricane": 82.72318561335902,
+  "tornado": 0.32113037893384716
+ },
+ "Keywords stripped (strict rule)|hurricane_harvey": {
+  "earthquake": 1.8963922294172062,
+  "flood": 4.902867715078631,
+  "wildfire": 8.048103607770583,
+  "hurricane": 84.27382053654024,
+  "tornado": 0.8788159111933395
+ },
+ "Keywords stripped (strict rule)|hurricane_irma": {
+  "earthquake": 8.426837645981223,
+  "flood": 8.037554385161439,
+  "wildfire": 10.029768719945043,
+  "hurricane": 73.46004121822762,
+  "tornado": 0.04579803068468056
+ },
+ "Keywords stripped (strict rule)|hurricane_maria": {
+  "earthquake": 7.363737486095662,
+  "flood": 5.383759733036707,
+  "wildfire": 5.139043381535039,
+  "hurricane": 82.1134593993326,
+  "tornado": 0.0
+ },
+ "Keywords stripped (strict rule)|mexico_earthquake": {
+  "earthquake": 1.763409257898604,
+  "flood": 2.718589272593681,
+  "wildfire": 5.216752387950037,
+  "hurricane": 90.2277736958119,
+  "tornado": 0.07347538574577517
+ },
+ "Keywords stripped (strict rule)|iraq_iran_earthquake": {
+  "earthquake": 45.53264604810997,
+  "flood": 3.7800687285223367,
+  "wildfire": 1.8900343642611683,
+  "hurricane": 48.10996563573883,
+  "tornado": 0.6872852233676976
+ },
+ "Keywords stripped (strict rule)|ACL_ICWSM_Nepal_Earthquake": {
+  "earthquake": 0.3103180760279286,
+  "flood": 73.85570209464701,
+  "wildfire": 0.1551590380139643,
+  "hurricane": 0.8533747090768037,
+  "tornado": 24.82544608223429
+ },
+ "Keywords stripped (strict rule)|srilanka_floods": {
+  "earthquake": 13.905325443786982,
+  "flood": 0.09861932938856016,
+  "wildfire": 4.536489151873767,
+  "hurricane": 81.45956607495069,
+  "tornado": 0.0
+ },
+ "Keywords stripped (strict rule)|ACL_ICWSM_Queensland_Floods": {
+  "earthquake": 56.61473461843148,
+  "flood": 0.0,
+  "wildfire": 0.44890414576181675,
+  "hurricane": 2.8518616318986005,
+  "tornado": 40.08449960390811
+ },
+ "Keywords stripped (strict rule)|california_wildfires_zs": {
+  "earthquake": 9.505459216441876,
+  "flood": 11.560693641618498,
+  "wildfire": 0.0,
+  "hurricane": 78.80539499036608,
+  "tornado": 0.12845215157353887
+ }
+}

@@ -1,0 +1,561 @@
+{
+  "config": {
+    "disaster_tokens_stripped": [
+      "*quake*",
+      "*seism*",
+      "*tremor*",
+      "*aftershock*",
+      "*flood*",
+      "*inundat*",
+      "*fire*",
+      "*hurrican*",
+      "*cyclon*",
+      "*typhoon*",
+      "*storm*",
+      "*tornad*",
+      "*twister*",
+      "*funnel*",
+      "*supercell*"
+    ],
+    "event_tokens_stripped": [
+      "mexico city",
+      "rockhampton",
+      "puerto rico",
+      "queensland",
+      "kermanshah",
+      "puertorico",
+      "santa rosa",
+      "california",
+      "australia",
+      "caribbean",
+      "mendocino",
+      "kurdistan",
+      "sri lanka",
+      "kathmandu",
+      "galveston",
+      "bundaberg",
+      "himalaya",
+      "srilanka",
+      "rockport",
+      "dominica",
+      "san juan",
+      "missouri",
+      "brisbane",
+      "beaumont",
+      "chiapas",
+      "florida",
+      "houston",
+      "barbuda",
+      "everest",
+      "ventura",
+      "colombo",
+      "sanjuan",
+      "morelos",
+      "puebla",
+      "mexico",
+      "harvey",
+      "joplin",
+      "ceylon",
+      "oaxaca",
+      "gorkha",
+      "sonoma",
+      "sarpol",
+      "miami",
+      "lanka",
+      "texas",
+      "tampa",
+      "maria",
+      "nepal",
+      "iran",
+      "irma",
+      "keys",
+      "napa",
+      "iraq",
+      "cuba",
+      "qld"
+    ],
+    "max_samples": null,
+    "seed": 42
+  },
+  "num_test_samples": 3867,
+  "num_with_image": 0,
+  "num_text_only": 3867,
+  "disaster_classes": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "results": {
+    "text_only_original": {
+      "accuracy": 0.0579,
+      "f1_weighted": 0.1095,
+      "f1_macro": 0.0219,
+      "precision": 1.0,
+      "recall": 0.0579,
+      "per_class": {
+        "earthquake": {
+          "precision": 1.0,
+          "recall": 0.0579,
+          "f1": 0.1095
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          224,
+          3507,
+          1,
+          7,
+          128
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_original": {
+      "accuracy": 0.0579,
+      "f1_weighted": 0.1095,
+      "f1_macro": 0.0219,
+      "precision": 1.0,
+      "recall": 0.0579,
+      "per_class": {
+        "earthquake": {
+          "precision": 1.0,
+          "recall": 0.0579,
+          "f1": 0.1095
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          224,
+          3507,
+          1,
+          7,
+          128
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "text_only_stripped": {
+      "accuracy": 0.0003,
+      "f1_weighted": 0.0005,
+      "f1_macro": 0.0001,
+      "precision": 1.0,
+      "recall": 0.0003,
+      "per_class": {
+        "earthquake": {
+          "precision": 1.0,
+          "recall": 0.0003,
+          "f1": 0.0005
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          3009,
+          5,
+          118,
+          734
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_stripped": {
+      "accuracy": 0.0003,
+      "f1_weighted": 0.0005,
+      "f1_macro": 0.0001,
+      "precision": 1.0,
+      "recall": 0.0003,
+      "per_class": {
+        "earthquake": {
+          "precision": 1.0,
+          "recall": 0.0003,
+          "f1": 0.0005
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          3009,
+          5,
+          118,
+          734
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    }
+  },
+  "deltas": {
+    "accuracy_drop_from_stripping_text": 0.0576,
+    "image_branch_contribution_original": 0.0,
+    "image_branch_contribution_stripped": 0.0
+  },
+  "qualitative_examples": [
+    {
+      "original_text": "@Libishski front page in all the states news papers, even trending on social media everywhere above Nepal. What a world huh?",
+      "stripped_text": "@Libishski front page in all the states news papers, even trending on social media everywhere above What a world huh?",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    },
+    {
+      "original_text": "RT @hardik_seth: #IndianArmy is like a #Mother, does work selflessly and never asks for anything in return.  #Salute2IndianForces #NepalQua\u2030\u00db_",
+      "stripped_text": "RT @hardik_seth: #IndianArmy is like a #Mother, does work selflessly and never asks for anything in return. #Salute2IndianForces",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "wildfire",
+      "fusion_stripped_pred": "wildfire",
+      "image_used": false
+    },
+    {
+      "original_text": "RT @kennethxrivera: Pray for Nepal &amp; Save Mary Jane Veloso. Lord, Please guide them with youre strengh and spirit. Please be with them. In \u2030\u00db_",
+      "stripped_text": "RT @kennethxrivera: Pray for &amp; Save Mary Jane Veloso. Lord, Please guide them with youre strengh and spirit. Please be with them. In \u2030\u00db_",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    },
+    {
+      "original_text": "RT @adgpi: Gen Dalbir Singh, COAS conveys his heartfelt condolences to the people of Nepal and assures full and speedy assistance in this h\u2030\u00db_",
+      "stripped_text": "RT @adgpi: Gen Dalbir Singh, COAS conveys his heartfelt condolences to the people of and assures full and speedy assistance in this h\u2030\u00db_",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    },
+    {
+      "original_text": "@NeoBlackFolks How To Make Free Calls To And From Nepal: After the devastating earthqu... http://t.co/JmgHYvXa1w #NeoBlack.Com",
+      "stripped_text": "@NeoBlackFolks How To Make Free Calls To And From After the devastating earthqu... http://t.co/JmgHYvXa1w #NeoBlack.Com",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    },
+    {
+      "original_text": "RT @ANI_news: Gen Dalbir Suhag talked to Nepal army chief yesterday,decided how OPS \u2030\u00db\u00f7maitri\u2030\u00db\u00aa shud be launched:Shaukeen Chauhan(addl.DG,Publ\u2030\u00db_",
+      "stripped_text": "RT @ANI_news: Gen Dalbir Suhag talked to army chief yesterday,decided how OPS \u2030\u00db\u00f7maitri\u2030\u00db\u00aa shud be launched:Shaukeen Chauhan(addl.DG,Publ\u2030\u00db_",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    },
+    {
+      "original_text": "RT @AFADTurkey: A search+rescue worker looks for a sign of life in a collapsed apartment building in Kathmandu. #NepalEarthquake http://t.c\u2030\u00db_",
+      "stripped_text": "RT @AFADTurkey: A search+rescue worker looks for a sign of life in a collapsed apartment building in http://t.c\u2030\u00db_",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    },
+    {
+      "original_text": "Nepal death toll from quake rises to 449: police http://t.co/zuYQah5piY",
+      "stripped_text": "death toll from rises to 449: police http://t.co/zuYQah5piY",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "adaderana: Nepal earthquake- SLAF flight departs Kathmandu  #lka #srilanka:    Ada Derana  @adaderana     :Nep... http://t.co/tfZSpGe25R",
+      "stripped_text": "adaderana: SLAF flight departs #lka Ada Derana @adaderana :Nep... http://t.co/tfZSpGe25R",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    },
+    {
+      "original_text": "#NepalEarthquake . Prayer pls",
+      "stripped_text": ". Prayer pls",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "RT @airnewsalerts: MEA opens 24 hour Control Room for queries regarding tragic #NepalEarthquake. Numbers:   #earthquake http://t.co/bWRkwpV\u2030\u00db_",
+      "stripped_text": "RT @airnewsalerts: MEA opens 24 hour Control Room for queries regarding tragic Numbers: http://t.co/bWRkwpV\u2030\u00db_",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    },
+    {
+      "original_text": "1 MI-17 helicopter of IAF shortly taking off from Kathmandu to Pokhara; other 6 MI-17 will ... - http://t.co/l16vOlK4yL #NewsInTweetsIndia",
+      "stripped_text": "1 MI-17 helicopter of IAF shortly taking off from to Pokhara; other 6 MI-17 will ... - http://t.co/l16vOlK4yL #NewsInTweetsIndia",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    },
+    {
+      "original_text": "Southern California Firefighters on Standby for Nepal Deployment http://t.co/JcWfUk3X9S liveleakfun  http://t.co/IONWArVRFy",
+      "stripped_text": "Southern on Standby for Deployment http://t.co/JcWfUk3X9S liveleakfun http://t.co/IONWArVRFy",
+      "true_label": "earthquake",
+      "text_only_original_pred": "wildfire",
+      "fusion_original_pred": "wildfire",
+      "text_only_stripped_pred": "hurricane",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": false
+    },
+    {
+      "original_text": "Israel Sending Aid Teams to Nepal After Quake: Israel was sending a delegation to Nepal Saturday to determine ... http://t.co/fjRuwl9vZI",
+      "stripped_text": "Israel Sending Aid Teams to After Israel was sending a delegation to Saturday to determine ... http://t.co/fjRuwl9vZI",
+      "true_label": "earthquake",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "earthquake",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": false
+    },
+    {
+      "original_text": "Let's pray for everyone in Nepal, hope they will find their loved ones &lt;3",
+      "stripped_text": "Let's pray for everyone in hope they will find their loved ones &lt;3",
+      "true_label": "earthquake",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    }
+  ]
+}

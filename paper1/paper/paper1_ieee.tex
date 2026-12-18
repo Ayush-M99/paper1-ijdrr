@@ -1,0 +1,40 @@
+% Paper 1 -- IEEE conference format, named version (NOT the ISCRAM submission; that is paper1_iscram.tex).
+% Text lives in abstract.tex and content.tex, shared with paper1_iscram.tex. Numbers: p1_numbers.tex.
+% Build: pdflatex paper1_ieee && biber paper1_ieee && pdflatex paper1_ieee && pdflatex paper1_ieee
+\documentclass[conference]{IEEEtran}
+\usepackage[backend=biber, style=ieee, maxbibnames=6]{biblatex}
+\addbibresource{paper1.bib}
+\input{p1_macros}
+\input{p1_numbers}  % all result numbers (auto-generated)
+\newcommand{\fitwidth}{\columnwidth}
+\newenvironment{widetable}{\begin{table*}[!t]}{\end{table*}}
+\newenvironment{widefigure}{\begin{figure*}[!t]}{\end{figure*}}
+\newenvironment{colfigure}{\begin{figure}[!t]}{\end{figure}}  % single-column figure
+\newcommand{\figvar}{}  % data-figure variant for this layout
+\newcommand{\colfigwidth}{\columnwidth}
+
+\newcommand{\kwsep}{,}
+\begin{document}
+
+\title{Do Multimodal Crisis Classifiers Generalize to Unseen Disasters? Keyword Shortcuts, Modality Shortcuts, and Late Fusion}
+
+\author{\IEEEauthorblockN{Ayush Mishra, U. Shivani Sri Varshini and G. Pradeep Reddy}
+\IEEEauthorblockA{Manipal Institute of Technology, Manipal Academy of Higher Education (MAHE), India}}
+
+\maketitle
+
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+\begin{IEEEkeywords}
+\input{keywords}
+\end{IEEEkeywords}
+
+\input{content}
+
+\input{backmatter}
+
+\printbibliography
+
+\end{document}

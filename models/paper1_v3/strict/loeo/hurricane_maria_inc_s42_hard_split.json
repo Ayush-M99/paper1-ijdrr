@@ -1,0 +1,527 @@
+{
+  "config": {
+    "disaster_tokens_stripped": [
+      "*quake*",
+      "*seism*",
+      "*tremor*",
+      "*aftershock*",
+      "*flood*",
+      "*inundat*",
+      "*fire*",
+      "*hurrican*",
+      "*cyclon*",
+      "*typhoon*",
+      "*storm*",
+      "*tornad*",
+      "*twister*",
+      "*funnel*",
+      "*supercell*"
+    ],
+    "event_tokens_stripped": [
+      "puerto rico",
+      "rockhampton",
+      "mexico city",
+      "california",
+      "puertorico",
+      "santa rosa",
+      "kermanshah",
+      "queensland",
+      "galveston",
+      "australia",
+      "sri lanka",
+      "kathmandu",
+      "bundaberg",
+      "mendocino",
+      "kurdistan",
+      "caribbean",
+      "missouri",
+      "srilanka",
+      "rockport",
+      "brisbane",
+      "san juan",
+      "beaumont",
+      "dominica",
+      "himalaya",
+      "barbuda",
+      "morelos",
+      "florida",
+      "chiapas",
+      "houston",
+      "everest",
+      "sanjuan",
+      "ventura",
+      "colombo",
+      "mexico",
+      "joplin",
+      "oaxaca",
+      "gorkha",
+      "puebla",
+      "sarpol",
+      "sonoma",
+      "ceylon",
+      "harvey",
+      "miami",
+      "tampa",
+      "lanka",
+      "texas",
+      "nepal",
+      "maria",
+      "napa",
+      "cuba",
+      "irma",
+      "iran",
+      "keys",
+      "iraq",
+      "qld"
+    ],
+    "max_samples": null,
+    "seed": 42
+  },
+  "num_test_samples": 4495,
+  "num_with_image": 4495,
+  "num_text_only": 0,
+  "disaster_classes": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "results": {
+    "text_only_original": {
+      "accuracy": 0.4759,
+      "f1_weighted": 0.6449,
+      "f1_macro": 0.129,
+      "precision": 1.0,
+      "recall": 0.4759,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 1.0,
+          "recall": 0.4759,
+          "f1": 0.6449
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          293,
+          645,
+          72,
+          2139,
+          1346
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_original": {
+      "accuracy": 0.9664,
+      "f1_weighted": 0.9829,
+      "f1_macro": 0.2457,
+      "precision": 1.0,
+      "recall": 0.9664,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 1.0,
+          "recall": 0.9664,
+          "f1": 0.9829
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          93,
+          27,
+          31,
+          4344
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane"
+      ]
+    },
+    "text_only_stripped": {
+      "accuracy": 0.1382,
+      "f1_weighted": 0.2428,
+      "f1_macro": 0.0486,
+      "precision": 1.0,
+      "recall": 0.1382,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 1.0,
+          "recall": 0.1382,
+          "f1": 0.2428
+        },
+        "tornado": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1180,
+          1325,
+          310,
+          621,
+          1059
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_stripped": {
+      "accuracy": 0.8211,
+      "f1_weighted": 0.9018,
+      "f1_macro": 0.2254,
+      "precision": 1.0,
+      "recall": 0.8211,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "flood": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "wildfire": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "hurricane": {
+          "precision": 1.0,
+          "recall": 0.8211,
+          "f1": 0.9018
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          331,
+          242,
+          231,
+          3691
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane"
+      ]
+    }
+  },
+  "deltas": {
+    "accuracy_drop_from_stripping_text": 0.3377,
+    "image_branch_contribution_original": 0.4905,
+    "image_branch_contribution_stripped": 0.6829
+  },
+  "qualitative_examples": [
+    {
+      "original_text": "as hurricane maria hits, the national hurricane center has no full-time director URL URL",
+      "stripped_text": "as hits, the national center has no full-time director URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "and puerto rico waited weeks without us support URL",
+      "stripped_text": "and waited weeks without us support URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "i'm so upset that she has bug bites and bruises from puerto rico but look at her, having a nice cold beer \u00e11 2 d URL",
+      "stripped_text": "i'm so upset that she has bug bites and bruises from but look at her, having a nice cold beer \u00e11 2 d URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "sc hospitals to receive patients evacuated because of hurricane maria URL URL",
+      "stripped_text": "sc hospitals to receive patients evacuated because of URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "storm watches issued as maria moves up the east coast URL URL",
+      "stripped_text": "watches issued as moves up the east coast URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "vet in puerto rico hurricane worse than war - shared from URL URL URL",
+      "stripped_text": "vet in worse than war - shared from URL URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": true
+    },
+    {
+      "original_text": "new jersey with mdj supporting puerto rico diosesbueno URL",
+      "stripped_text": "new jersey with mdj supporting diosesbueno URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "wildfire",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "key technology and public policy leaders discuss puerto rico case at washington dc event - URL URL",
+      "stripped_text": "key technology and public policy leaders discuss case at washington dc event - URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "watching maria: tropical storm watch issued for nc coast URL URL",
+      "stripped_text": "watching tropical watch issued for nc coast URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "earthquake",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "stray dog beach is hauntingly empty. what about the dogs of puerto rico after maria? URL URL",
+      "stripped_text": "stray dog beach is hauntingly empty. what about the dogs of after URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "wildfire",
+      "image_used": true
+    },
+    {
+      "original_text": "rt USER : whitefish energy working on puerto rico power grid URL URL",
+      "stripped_text": "rt USER : whitefish energy working on power grid URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "important notice due to hurricane maria, congo bar puntacana will be closed tonight. URL",
+      "stripped_text": "important notice due to congo bar puntacana will be closed tonight. URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "flood",
+      "image_used": true
+    },
+    {
+      "original_text": "rt USER : lin-manuel miranda is studio 57 to discuss his new song benefiting puerto rico. USER URL",
+      "stripped_text": "rt USER : lin-manuel miranda is studio 57 to discuss his new song benefiting . USER URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "meet 8 amazing dogs that were rescued from hurricanemaria URL URL",
+      "stripped_text": "meet 8 amazing dogs that were rescued from URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "hurricanemaria seven major actions we are currently implementing for the recovery of dominica URL",
+      "stripped_text": "seven major actions we are currently implementing for the recovery of URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    }
+  ]
+}

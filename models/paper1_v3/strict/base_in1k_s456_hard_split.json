@@ -1,0 +1,561 @@
+{
+  "config": {
+    "disaster_tokens_stripped": [
+      "*quake*",
+      "*seism*",
+      "*tremor*",
+      "*aftershock*",
+      "*flood*",
+      "*inundat*",
+      "*fire*",
+      "*hurrican*",
+      "*cyclon*",
+      "*typhoon*",
+      "*storm*",
+      "*tornad*",
+      "*twister*",
+      "*funnel*",
+      "*supercell*"
+    ],
+    "event_tokens_stripped": [
+      "mexico city",
+      "puerto rico",
+      "rockhampton",
+      "california",
+      "santa rosa",
+      "queensland",
+      "puertorico",
+      "kermanshah",
+      "sri lanka",
+      "kurdistan",
+      "australia",
+      "bundaberg",
+      "mendocino",
+      "galveston",
+      "caribbean",
+      "kathmandu",
+      "beaumont",
+      "san juan",
+      "rockport",
+      "dominica",
+      "himalaya",
+      "srilanka",
+      "brisbane",
+      "missouri",
+      "sanjuan",
+      "barbuda",
+      "florida",
+      "everest",
+      "ventura",
+      "chiapas",
+      "houston",
+      "morelos",
+      "colombo",
+      "gorkha",
+      "sarpol",
+      "sonoma",
+      "ceylon",
+      "mexico",
+      "joplin",
+      "oaxaca",
+      "harvey",
+      "puebla",
+      "nepal",
+      "lanka",
+      "miami",
+      "tampa",
+      "maria",
+      "texas",
+      "napa",
+      "irma",
+      "cuba",
+      "iran",
+      "keys",
+      "iraq",
+      "qld"
+    ],
+    "max_samples": null,
+    "seed": 42
+  },
+  "num_test_samples": 5726,
+  "num_with_image": 3601,
+  "num_text_only": 2125,
+  "disaster_classes": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "results": {
+    "text_only_original": {
+      "accuracy": 0.9284,
+      "f1_weighted": 0.931,
+      "f1_macro": 0.9194,
+      "precision": 0.9454,
+      "recall": 0.9284,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.9422,
+          "recall": 0.9983,
+          "f1": 0.9694
+        },
+        "flood": {
+          "precision": 0.9274,
+          "recall": 0.9889,
+          "f1": 0.9572
+        },
+        "wildfire": {
+          "precision": 0.9743,
+          "recall": 0.9743,
+          "f1": 0.9743
+        },
+        "hurricane": {
+          "precision": 0.9991,
+          "recall": 0.856,
+          "f1": 0.922
+        },
+        "tornado": {
+          "precision": 0.6312,
+          "recall": 1.0,
+          "f1": 0.7739
+        }
+      },
+      "confusion_matrix": [
+        [
+          1142,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          8,
+          1162,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          3,
+          303,
+          1,
+          2
+        ],
+        [
+          60,
+          88,
+          5,
+          2300,
+          234
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          409
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_original": {
+      "accuracy": 0.9909,
+      "f1_weighted": 0.991,
+      "f1_macro": 0.9869,
+      "precision": 0.9911,
+      "recall": 0.9909,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.9853,
+          "recall": 0.9948,
+          "f1": 0.99
+        },
+        "flood": {
+          "precision": 0.9983,
+          "recall": 0.9889,
+          "f1": 0.9936
+        },
+        "wildfire": {
+          "precision": 0.9417,
+          "recall": 0.9871,
+          "f1": 0.9639
+        },
+        "hurricane": {
+          "precision": 0.9966,
+          "recall": 0.9892,
+          "f1": 0.9929
+        },
+        "tornado": {
+          "precision": 0.9879,
+          "recall": 1.0,
+          "f1": 0.9939
+        }
+      },
+      "confusion_matrix": [
+        [
+          1138,
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          5,
+          1162,
+          3,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          307,
+          3,
+          1
+        ],
+        [
+          12,
+          1,
+          14,
+          2658,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          409
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "text_only_stripped": {
+      "accuracy": 0.3734,
+      "f1_weighted": 0.3255,
+      "f1_macro": 0.3496,
+      "precision": 0.6122,
+      "recall": 0.3734,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.3501,
+          "recall": 0.8785,
+          "f1": 0.5006
+        },
+        "flood": {
+          "precision": 0.3732,
+          "recall": 0.3821,
+          "f1": 0.3776
+        },
+        "wildfire": {
+          "precision": 0.3319,
+          "recall": 0.254,
+          "f1": 0.2878
+        },
+        "hurricane": {
+          "precision": 0.9162,
+          "recall": 0.1303,
+          "f1": 0.2281
+        },
+        "tornado": {
+          "precision": 0.2471,
+          "recall": 0.6235,
+          "f1": 0.3539
+        }
+      },
+      "confusion_matrix": [
+        [
+          1005,
+          69,
+          16,
+          11,
+          43
+        ],
+        [
+          598,
+          449,
+          4,
+          2,
+          122
+        ],
+        [
+          113,
+          59,
+          79,
+          19,
+          41
+        ],
+        [
+          1064,
+          564,
+          138,
+          350,
+          571
+        ],
+        [
+          91,
+          62,
+          1,
+          0,
+          255
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    },
+    "fusion_stripped": {
+      "accuracy": 0.6897,
+      "f1_weighted": 0.692,
+      "f1_macro": 0.6071,
+      "precision": 0.7262,
+      "recall": 0.6897,
+      "per_class": {
+        "earthquake": {
+          "precision": 0.5134,
+          "recall": 0.7535,
+          "f1": 0.6107
+        },
+        "flood": {
+          "precision": 0.7025,
+          "recall": 0.3898,
+          "f1": 0.5014
+        },
+        "wildfire": {
+          "precision": 0.3566,
+          "recall": 0.5916,
+          "f1": 0.445
+        },
+        "hurricane": {
+          "precision": 0.8834,
+          "recall": 0.815,
+          "f1": 0.8479
+        },
+        "tornado": {
+          "precision": 0.6375,
+          "recall": 0.6235,
+          "f1": 0.6304
+        }
+      },
+      "confusion_matrix": [
+        [
+          862,
+          55,
+          50,
+          164,
+          13
+        ],
+        [
+          557,
+          458,
+          6,
+          35,
+          119
+        ],
+        [
+          21,
+          11,
+          184,
+          90,
+          5
+        ],
+        [
+          148,
+          66,
+          275,
+          2190,
+          8
+        ],
+        [
+          91,
+          62,
+          1,
+          0,
+          255
+        ]
+      ],
+      "class_names": [
+        "earthquake",
+        "flood",
+        "wildfire",
+        "hurricane",
+        "tornado"
+      ]
+    }
+  },
+  "deltas": {
+    "accuracy_drop_from_stripping_text": 0.555,
+    "image_branch_contribution_original": 0.0625,
+    "image_branch_contribution_stripped": 0.3163
+  },
+  "qualitative_examples": [
+    {
+      "original_text": "Rockhampton braced for weekend flood: 1:09 PM http://t.co/hgRRV3es #australia",
+      "stripped_text": "braced for weekend 1:09 PM http://t.co/hgRRV3es",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "world series starring native sons is a bright light for still darkened puerto rico URL URL",
+      "stripped_text": "world series starring native sons is a bright light for still darkened URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "wildfire",
+      "fusion_stripped_pred": "wildfire",
+      "image_used": true
+    },
+    {
+      "original_text": "panthers, magic helping communities recover after hurricane irma URL URL",
+      "stripped_text": "panthers, magic helping communities recover after URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "rt USER : gotta ass so big like sun. i hope gotta tornado for a tongue i wanna cum \u00e11 2 b URL",
+      "stripped_text": "rt USER : gotta ass so big like sun. i hope gotta for a tongue i wanna cum \u00e11 2 b URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "tornado",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "rt USER : oes students packing bags for hurricane harvey victims! great community spirit! USER URL",
+      "stripped_text": "rt USER : oes students packing bags for victims! great community spirit! USER URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "rt USER : oes students packing bags for hurricane harvey victims! great community spirit! USER URL",
+      "stripped_text": "rt USER : oes students packing bags for victims! great community spirit! USER URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "rt USER : oes students packing bags for hurricane harvey victims! great community spirit! USER URL",
+      "stripped_text": "rt USER : oes students packing bags for victims! great community spirit! USER URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "hurricane irma business recovery resources reminder URL URL",
+      "stripped_text": "business recovery resources reminder URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": true
+    },
+    {
+      "original_text": "operation blue roof helps protect irma-damaged homes in fort myers, lee, collier counties URL URL",
+      "stripped_text": "operation blue roof helps protect homes in fort myers, lee, collier counties URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "Body of fifth flood victim found: POLICE have found the body of Queensland's fifth flood victim in a car in the ... http://t.co/iQ2SbJby",
+      "stripped_text": "Body of fifth victim found: POLICE have found the body of fifth victim in a car in the ... http://t.co/iQ2SbJby",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "RT @dailytelegraph: Body of fifth flood victim found: POLICE have found the body of Queensland's fifth flood victim in a car in the ...  ...",
+      "stripped_text": "RT @dailytelegraph: Body of fifth victim found: POLICE have found the body of fifth victim in a car in the ... ...",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "tornado",
+      "image_used": false
+    },
+    {
+      "original_text": "Body of fifth flood victim found: POLICE have found the body of Queensland's fifth flood victim in a car in the ... http://t.co/VykanyYt",
+      "stripped_text": "Body of fifth victim found: POLICE have found the body of fifth victim in a car in the ... http://t.co/VykanyYt",
+      "true_label": "flood",
+      "text_only_original_pred": "flood",
+      "fusion_original_pred": "flood",
+      "text_only_stripped_pred": "earthquake",
+      "fusion_stripped_pred": "earthquake",
+      "image_used": false
+    },
+    {
+      "original_text": "fire chief: we got outrun by the fires URL usnews usrc URL",
+      "stripped_text": "chief: we got outrun by the URL usnews usrc URL",
+      "true_label": "wildfire",
+      "text_only_original_pred": "wildfire",
+      "fusion_original_pred": "wildfire",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "wildfire",
+      "image_used": true
+    },
+    {
+      "original_text": "five ways to understand hurricane irma's record-breaking power: URL URL",
+      "stripped_text": "five ways to understand record-breaking power: URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "flood",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    },
+    {
+      "original_text": "rt USER : a delta flight beat hurricane irma out of san juan airport, and it was nbd URL URL",
+      "stripped_text": "rt USER : a delta flight beat out of airport, and it was nbd URL URL",
+      "true_label": "hurricane",
+      "text_only_original_pred": "hurricane",
+      "fusion_original_pred": "hurricane",
+      "text_only_stripped_pred": "tornado",
+      "fusion_stripped_pred": "hurricane",
+      "image_used": true
+    }
+  ]
+}

@@ -1,0 +1,945 @@
+{
+  "model": "openai/clip-vit-large-patch14",
+  "templates": [
+    "a photo of a {}.",
+    "a photo of the aftermath of a {}.",
+    "a picture of {} damage.",
+    "a news photo of a {}."
+  ],
+  "classes": [
+    "earthquake",
+    "flood",
+    "wildfire",
+    "hurricane",
+    "tornado"
+  ],
+  "logit_scale": 100.0,
+  "sets": {
+    "main": {
+      "n": 5726,
+      "n_with_image": 3601,
+      "n_image_loaded": 3589,
+      "image_only_on_image_posts": {
+        "accuracy": 0.6372,
+        "f1_macro": 0.4462,
+        "n": 3589,
+        "pred_counts": {
+          "earthquake": 689,
+          "flood": 670,
+          "wildfire": 334,
+          "hurricane": 1778,
+          "tornado": 118
+        }
+      },
+      "original": {
+        "text": {
+          "accuracy": 0.8755,
+          "f1_macro": 0.8661,
+          "n": 5726,
+          "pred_counts": {
+            "earthquake": 1162,
+            "flood": 1387,
+            "wildfire": 384,
+            "hurricane": 2307,
+            "tornado": 486
+          }
+        },
+        "mean": {
+          "accuracy": 0.8715,
+          "f1_macro": 0.8675,
+          "n": 5726,
+          "pred_counts": {
+            "earthquake": 1161,
+            "flood": 1425,
+            "wildfire": 378,
+            "hurricane": 2283,
+            "tornado": 479
+          }
+        }
+      },
+      "stripped_original_rule": {
+        "text": {
+          "accuracy": 0.4666,
+          "f1_macro": 0.4501,
+          "n": 5726,
+          "pred_counts": {
+            "earthquake": 1830,
+            "flood": 2089,
+            "wildfire": 481,
+            "hurricane": 861,
+            "tornado": 465
+          }
+        },
+        "mean": {
+          "accuracy": 0.6205,
+          "f1_macro": 0.5963,
+          "n": 5726,
+          "pred_counts": {
+            "earthquake": 1514,
+            "flood": 1715,
+            "wildfire": 466,
+            "hurricane": 1571,
+            "tornado": 460
+          }
+        }
+      },
+      "stripped_strict": {
+        "text": {
+          "accuracy": 0.3669,
+          "f1_macro": 0.3607,
+          "n": 5726,
+          "pred_counts": {
+            "earthquake": 1809,
+            "flood": 2665,
+            "wildfire": 417,
+            "hurricane": 573,
+            "tornado": 262
+          }
+        },
+        "mean": {
+          "accuracy": 0.5587,
+          "f1_macro": 0.5516,
+          "n": 5726,
+          "pred_counts": {
+            "earthquake": 1417,
+            "flood": 2185,
+            "wildfire": 426,
+            "hurricane": 1435,
+            "tornado": 263
+          }
+        }
+      }
+    },
+    "hurricane_harvey": {
+      "n": 4324,
+      "n_with_image": 4323,
+      "n_image_loaded": 4321,
+      "image_only_on_image_posts": {
+        "accuracy": 0.4231,
+        "f1_macro": 0.1189,
+        "n": 4321,
+        "pred_counts": {
+          "earthquake": 398,
+          "flood": 1597,
+          "wildfire": 149,
+          "hurricane": 1828,
+          "tornado": 349
+        }
+      },
+      "original": {
+        "text": {
+          "accuracy": 0.6744,
+          "f1_macro": 0.1611,
+          "n": 4324,
+          "pred_counts": {
+            "earthquake": 105,
+            "flood": 863,
+            "wildfire": 55,
+            "hurricane": 2916,
+            "tornado": 385
+          }
+        },
+        "mean": {
+          "accuracy": 0.6205,
+          "f1_macro": 0.1532,
+          "n": 4324,
+          "pred_counts": {
+            "earthquake": 147,
+            "flood": 1099,
+            "wildfire": 53,
+            "hurricane": 2683,
+            "tornado": 342
+          }
+        }
+      },
+      "stripped_original_rule": {
+        "text": {
+          "accuracy": 0.2333,
+          "f1_macro": 0.0757,
+          "n": 4324,
+          "pred_counts": {
+            "earthquake": 957,
+            "flood": 1819,
+            "wildfire": 329,
+            "hurricane": 1009,
+            "tornado": 210
+          }
+        },
+        "mean": {
+          "accuracy": 0.3696,
+          "f1_macro": 0.1079,
+          "n": 4324,
+          "pred_counts": {
+            "earthquake": 490,
+            "flood": 1831,
+            "wildfire": 155,
+            "hurricane": 1598,
+            "tornado": 250
+          }
+        }
+      },
+      "stripped_strict": {
+        "text": {
+          "accuracy": 0.1235,
+          "f1_macro": 0.044,
+          "n": 4324,
+          "pred_counts": {
+            "earthquake": 1184,
+            "flood": 2035,
+            "wildfire": 356,
+            "hurricane": 534,
+            "tornado": 215
+          }
+        },
+        "mean": {
+          "accuracy": 0.3053,
+          "f1_macro": 0.0936,
+          "n": 4324,
+          "pred_counts": {
+            "earthquake": 563,
+            "flood": 2008,
+            "wildfire": 161,
+            "hurricane": 1320,
+            "tornado": 272
+          }
+        }
+      }
+    },
+    "hurricane_irma": {
+      "n": 4367,
+      "n_with_image": 4367,
+      "n_image_loaded": 4365,
+      "image_only_on_image_posts": {
+        "accuracy": 0.7061,
+        "f1_macro": 0.1655,
+        "n": 4365,
+        "pred_counts": {
+          "earthquake": 421,
+          "flood": 608,
+          "wildfire": 151,
+          "hurricane": 3082,
+          "tornado": 103
+        }
+      },
+      "original": {
+        "text": {
+          "accuracy": 0.9123,
+          "f1_macro": 0.1908,
+          "n": 4367,
+          "pred_counts": {
+            "earthquake": 74,
+            "flood": 257,
+            "wildfire": 38,
+            "hurricane": 3984,
+            "tornado": 14
+          }
+        },
+        "mean": {
+          "accuracy": 0.9201,
+          "f1_macro": 0.1917,
+          "n": 4367,
+          "pred_counts": {
+            "earthquake": 79,
+            "flood": 212,
+            "wildfire": 40,
+            "hurricane": 4018,
+            "tornado": 18
+          }
+        }
+      },
+      "stripped_original_rule": {
+        "text": {
+          "accuracy": 0.308,
+          "f1_macro": 0.0942,
+          "n": 4367,
+          "pred_counts": {
+            "earthquake": 920,
+            "flood": 1717,
+            "wildfire": 282,
+            "hurricane": 1345,
+            "tornado": 103
+          }
+        },
+        "mean": {
+          "accuracy": 0.6185,
+          "f1_macro": 0.1529,
+          "n": 4367,
+          "pred_counts": {
+            "earthquake": 475,
+            "flood": 989,
+            "wildfire": 140,
+            "hurricane": 2701,
+            "tornado": 62
+          }
+        }
+      },
+      "stripped_strict": {
+        "text": {
+          "accuracy": 0.2439,
+          "f1_macro": 0.0784,
+          "n": 4367,
+          "pred_counts": {
+            "earthquake": 1061,
+            "flood": 1846,
+            "wildfire": 309,
+            "hurricane": 1065,
+            "tornado": 86
+          }
+        },
+        "mean": {
+          "accuracy": 0.5945,
+          "f1_macro": 0.1491,
+          "n": 4367,
+          "pred_counts": {
+            "earthquake": 517,
+            "flood": 1053,
+            "wildfire": 141,
+            "hurricane": 2596,
+            "tornado": 60
+          }
+        }
+      }
+    },
+    "hurricane_maria": {
+      "n": 4495,
+      "n_with_image": 4495,
+      "n_image_loaded": 4494,
+      "image_only_on_image_posts": {
+        "accuracy": 0.747,
+        "f1_macro": 0.171,
+        "n": 4494,
+        "pred_counts": {
+          "earthquake": 438,
+          "flood": 572,
+          "wildfire": 92,
+          "hurricane": 3357,
+          "tornado": 35
+        }
+      },
+      "original": {
+        "text": {
+          "accuracy": 0.9112,
+          "f1_macro": 0.1907,
+          "n": 4495,
+          "pred_counts": {
+            "earthquake": 136,
+            "flood": 222,
+            "wildfire": 28,
+            "hurricane": 4096,
+            "tornado": 13
+          }
+        },
+        "mean": {
+          "accuracy": 0.9232,
+          "f1_macro": 0.192,
+          "n": 4495,
+          "pred_counts": {
+            "earthquake": 109,
+            "flood": 211,
+            "wildfire": 19,
+            "hurricane": 4150,
+            "tornado": 6
+          }
+        }
+      },
+      "stripped_original_rule": {
+        "text": {
+          "accuracy": 0.3544,
+          "f1_macro": 0.1047,
+          "n": 4495,
+          "pred_counts": {
+            "earthquake": 1021,
+            "flood": 1549,
+            "wildfire": 245,
+            "hurricane": 1593,
+            "tornado": 87
+          }
+        },
+        "mean": {
+          "accuracy": 0.6643,
+          "f1_macro": 0.1597,
+          "n": 4495,
+          "pred_counts": {
+            "earthquake": 491,
+            "flood": 895,
+            "wildfire": 95,
+            "hurricane": 2986,
+            "tornado": 28
+          }
+        }
+      },
+      "stripped_strict": {
+        "text": {
+          "accuracy": 0.2038,
+          "f1_macro": 0.0677,
+          "n": 4495,
+          "pred_counts": {
+            "earthquake": 1280,
+            "flood": 1934,
+            "wildfire": 275,
+            "hurricane": 916,
+            "tornado": 90
+          }
+        },
+        "mean": {
+          "accuracy": 0.604,
+          "f1_macro": 0.1506,
+          "n": 4495,
+          "pred_counts": {
+            "earthquake": 597,
+            "flood": 1045,
+            "wildfire": 102,
+            "hurricane": 2715,
+            "tornado": 36
+          }
+        }
+      }
+    },
+    "mexico_earthquake": {
+      "n": 1361,
+      "n_with_image": 1361,
+      "n_image_loaded": 1360,
+      "image_only_on_image_posts": {
+        "accuracy": 0.8096,
+        "f1_macro": 0.179,
+        "n": 1360,
+        "pred_counts": {
+          "earthquake": 1101,
+          "flood": 64,
+          "wildfire": 43,
+          "hurricane": 143,
+          "tornado": 9
+        }
+      },
+      "original": {
+        "text": {
+          "accuracy": 0.9662,
+          "f1_macro": 0.2457,
+          "n": 1361,
+          "pred_counts": {
+            "earthquake": 1315,
+            "flood": 21,
+            "wildfire": 5,
+            "hurricane": 20,
+            "tornado": 0
+          }
+        },
+        "mean": {
+          "accuracy": 0.9772,
+          "f1_macro": 0.2471,
+          "n": 1361,
+          "pred_counts": {
+            "earthquake": 1330,
+            "flood": 7,
+            "wildfire": 3,
+            "hurricane": 21,
+            "tornado": 0
+          }
+        }
+      },
+      "stripped_original_rule": {
+        "text": {
+          "accuracy": 0.6547,
+          "f1_macro": 0.1583,
+          "n": 1361,
+          "pred_counts": {
+            "earthquake": 891,
+            "flood": 332,
+            "wildfire": 61,
+            "hurricane": 62,
+            "tornado": 15
+          }
+        },
+        "mean": {
+          "accuracy": 0.8538,
+          "f1_macro": 0.1842,
+          "n": 1361,
+          "pred_counts": {
+            "earthquake": 1162,
+            "flood": 94,
+            "wildfire": 31,
+            "hurricane": 66,
+            "tornado": 8
+          }
+        }
+      },
+      "stripped_strict": {
+        "text": {
+          "accuracy": 0.5687,
+          "f1_macro": 0.145,
+          "n": 1361,
+          "pred_counts": {
+            "earthquake": 774,
+            "flood": 443,
+            "wildfire": 67,
+            "hurricane": 64,
+            "tornado": 13
+          }
+        },
+        "mean": {
+          "accuracy": 0.8185,
+          "f1_macro": 0.18,
+          "n": 1361,
+          "pred_counts": {
+            "earthquake": 1114,
+            "flood": 132,
+            "wildfire": 40,
+            "hurricane": 67,
+            "tornado": 8
+          }
+        }
+      }
+    },
+    "iraq_iran_earthquake": {
+      "n": 582,
+      "n_with_image": 582,
+      "n_image_loaded": 582,
+      "image_only_on_image_posts": {
+        "accuracy": 0.8402,
+        "f1_macro": 0.2283,
+        "n": 582,
+        "pred_counts": {
+          "earthquake": 489,
+          "flood": 61,
+          "wildfire": 5,
+          "hurricane": 27,
+          "tornado": 0
+        }
+      },
+      "original": {
+        "text": {
+          "accuracy": 0.9845,
+          "f1_macro": 0.3307,
+          "n": 582,
+          "pred_counts": {
+            "earthquake": 573,
+            "flood": 5,
+            "wildfire": 4,
+            "hurricane": 0,
+            "tornado": 0
+          }
+        },
+        "mean": {
+          "accuracy": 0.9966,
+          "f1_macro": 0.4991,
+          "n": 582,
+          "pred_counts": {
+            "earthquake": 580,
+            "flood": 2,
+            "wildfire": 0,
+            "hurricane": 0,
+            "tornado": 0
+          }
+        }
+      },
+      "stripped_original_rule": {
+        "text": {
+          "accuracy": 0.6426,
+          "f1_macro": 0.1565,
+          "n": 582,
+          "pred_counts": {
+            "earthquake": 374,
+            "flood": 156,
+            "wildfire": 40,
+            "hurricane": 4,
+            "tornado": 8
+          }
+        },
+        "mean": {
+          "accuracy": 0.8591,
+          "f1_macro": 0.2311,
+          "n": 582,
+          "pred_counts": {
+            "earthquake": 500,
+            "flood": 71,
+            "wildfire": 8,
+            "hurricane": 3,
+            "tornado": 0
+          }
+        }
+      },
+      "stripped_strict": {
+        "text": {
+          "accuracy": 0.5756,
+          "f1_macro": 0.1461,
+          "n": 582,
+          "pred_counts": {
+            "earthquake": 335,
+            "flood": 189,
+            "wildfire": 46,
+            "hurricane": 5,
+            "tornado": 7
+          }
+        },
+        "mean": {
+          "accuracy": 0.8454,
+          "f1_macro": 0.2291,
+          "n": 582,
+          "pred_counts": {
+            "earthquake": 492,
+            "flood": 82,
+            "wildfire": 6,
+            "hurricane": 2,
+            "tornado": 0
+          }
+        }
+      }
+    },
+    "ACL_ICWSM_Nepal_Earthquake": {
+      "n": 3867,
+      "n_with_image": 0,
+      "n_image_loaded": 0,
+      "original": {
+        "text": {
+          "accuracy": 0.8663,
+          "f1_macro": 0.1857,
+          "n": 3867,
+          "pred_counts": {
+            "earthquake": 3350,
+            "flood": 401,
+            "wildfire": 105,
+            "hurricane": 10,
+            "tornado": 1
+          }
+        },
+        "mean": {
+          "accuracy": 0.8663,
+          "f1_macro": 0.1857,
+          "n": 3867,
+          "pred_counts": {
+            "earthquake": 3350,
+            "flood": 401,
+            "wildfire": 105,
+            "hurricane": 10,
+            "tornado": 1
+          }
+        }
+      },
+      "stripped_original_rule": {
+        "text": {
+          "accuracy": 0.8353,
+          "f1_macro": 0.182,
+          "n": 3867,
+          "pred_counts": {
+            "earthquake": 3230,
+            "flood": 486,
+            "wildfire": 138,
+            "hurricane": 11,
+            "tornado": 2
+          }
+        },
+        "mean": {
+          "accuracy": 0.8353,
+          "f1_macro": 0.182,
+          "n": 3867,
+          "pred_counts": {
+            "earthquake": 3230,
+            "flood": 486,
+            "wildfire": 138,
+            "hurricane": 11,
+            "tornado": 2
+          }
+        }
+      },
+      "stripped_strict": {
+        "text": {
+          "accuracy": 0.4355,
+          "f1_macro": 0.1213,
+          "n": 3867,
+          "pred_counts": {
+            "earthquake": 1684,
+            "flood": 1860,
+            "wildfire": 260,
+            "hurricane": 46,
+            "tornado": 17
+          }
+        },
+        "mean": {
+          "accuracy": 0.4355,
+          "f1_macro": 0.1213,
+          "n": 3867,
+          "pred_counts": {
+            "earthquake": 1684,
+            "flood": 1860,
+            "wildfire": 260,
+            "hurricane": 46,
+            "tornado": 17
+          }
+        }
+      }
+    },
+    "srilanka_floods": {
+      "n": 1014,
+      "n_with_image": 1014,
+      "n_image_loaded": 1014,
+      "image_only_on_image_posts": {
+        "accuracy": 0.3984,
+        "f1_macro": 0.114,
+        "n": 1014,
+        "pred_counts": {
+          "earthquake": 304,
+          "flood": 404,
+          "wildfire": 40,
+          "hurricane": 231,
+          "tornado": 35
+        }
+      },
+      "original": {
+        "text": {
+          "accuracy": 0.5986,
+          "f1_macro": 0.1498,
+          "n": 1014,
+          "pred_counts": {
+            "earthquake": 133,
+            "flood": 607,
+            "wildfire": 112,
+            "hurricane": 110,
+            "tornado": 52
+          }
+        },
+        "mean": {
+          "accuracy": 0.569,
+          "f1_macro": 0.1451,
+          "n": 1014,
+          "pred_counts": {
+            "earthquake": 182,
+            "flood": 577,
+            "wildfire": 76,
+            "hurricane": 145,
+            "tornado": 34
+          }
+        }
+      },
+      "stripped_original_rule": {
+        "text": {
+          "accuracy": 0.5897,
+          "f1_macro": 0.1484,
+          "n": 1014,
+          "pred_counts": {
+            "earthquake": 200,
+            "flood": 598,
+            "wildfire": 119,
+            "hurricane": 45,
+            "tornado": 52
+          }
+        },
+        "mean": {
+          "accuracy": 0.568,
+          "f1_macro": 0.1449,
+          "n": 1014,
+          "pred_counts": {
+            "earthquake": 206,
+            "flood": 576,
+            "wildfire": 80,
+            "hurricane": 119,
+            "tornado": 33
+          }
+        }
+      },
+      "stripped_strict": {
+        "text": {
+          "accuracy": 0.5464,
+          "f1_macro": 0.1413,
+          "n": 1014,
+          "pred_counts": {
+            "earthquake": 236,
+            "flood": 554,
+            "wildfire": 127,
+            "hurricane": 42,
+            "tornado": 55
+          }
+        },
+        "mean": {
+          "accuracy": 0.5444,
+          "f1_macro": 0.141,
+          "n": 1014,
+          "pred_counts": {
+            "earthquake": 244,
+            "flood": 552,
+            "wildfire": 79,
+            "hurricane": 106,
+            "tornado": 33
+          }
+        }
+      }
+    },
+    "ACL_ICWSM_Queensland_Floods": {
+      "n": 3787,
+      "n_with_image": 0,
+      "n_image_loaded": 0,
+      "original": {
+        "text": {
+          "accuracy": 0.9662,
+          "f1_macro": 0.1966,
+          "n": 3787,
+          "pred_counts": {
+            "earthquake": 25,
+            "flood": 3659,
+            "wildfire": 38,
+            "hurricane": 32,
+            "tornado": 33
+          }
+        },
+        "mean": {
+          "accuracy": 0.9662,
+          "f1_macro": 0.1966,
+          "n": 3787,
+          "pred_counts": {
+            "earthquake": 25,
+            "flood": 3659,
+            "wildfire": 38,
+            "hurricane": 32,
+            "tornado": 33
+          }
+        }
+      },
+      "stripped_original_rule": {
+        "text": {
+          "accuracy": 0.6361,
+          "f1_macro": 0.1555,
+          "n": 3787,
+          "pred_counts": {
+            "earthquake": 484,
+            "flood": 2409,
+            "wildfire": 421,
+            "hurricane": 232,
+            "tornado": 241
+          }
+        },
+        "mean": {
+          "accuracy": 0.6361,
+          "f1_macro": 0.1555,
+          "n": 3787,
+          "pred_counts": {
+            "earthquake": 484,
+            "flood": 2409,
+            "wildfire": 421,
+            "hurricane": 232,
+            "tornado": 241
+          }
+        }
+      },
+      "stripped_strict": {
+        "text": {
+          "accuracy": 0.6615,
+          "f1_macro": 0.1592,
+          "n": 3787,
+          "pred_counts": {
+            "earthquake": 1046,
+            "flood": 2505,
+            "wildfire": 120,
+            "hurricane": 66,
+            "tornado": 50
+          }
+        },
+        "mean": {
+          "accuracy": 0.6615,
+          "f1_macro": 0.1592,
+          "n": 3787,
+          "pred_counts": {
+            "earthquake": 1046,
+            "flood": 2505,
+            "wildfire": 120,
+            "hurricane": 66,
+            "tornado": 50
+          }
+        }
+      }
+    },
+    "california_wildfires_zs": {
+      "n": 1557,
+      "n_with_image": 1557,
+      "n_image_loaded": 1537,
+      "image_only_on_image_posts": {
+        "accuracy": 0.7885,
+        "f1_macro": 0.1764,
+        "n": 1537,
+        "pred_counts": {
+          "earthquake": 146,
+          "flood": 40,
+          "wildfire": 1212,
+          "hurricane": 133,
+          "tornado": 6
+        }
+      },
+      "original": {
+        "text": {
+          "accuracy": 0.957,
+          "f1_macro": 0.2445,
+          "n": 1557,
+          "pred_counts": {
+            "earthquake": 33,
+            "flood": 31,
+            "wildfire": 1490,
+            "hurricane": 3,
+            "tornado": 0
+          }
+        },
+        "mean": {
+          "accuracy": 0.975,
+          "f1_macro": 0.2468,
+          "n": 1557,
+          "pred_counts": {
+            "earthquake": 15,
+            "flood": 11,
+            "wildfire": 1518,
+            "hurricane": 13,
+            "tornado": 0
+          }
+        }
+      },
+      "stripped_original_rule": {
+        "text": {
+          "accuracy": 0.5022,
+          "f1_macro": 0.1337,
+          "n": 1557,
+          "pred_counts": {
+            "earthquake": 371,
+            "flood": 354,
+            "wildfire": 782,
+            "hurricane": 40,
+            "tornado": 10
+          }
+        },
+        "mean": {
+          "accuracy": 0.8452,
+          "f1_macro": 0.1832,
+          "n": 1557,
+          "pred_counts": {
+            "earthquake": 107,
+            "flood": 85,
+            "wildfire": 1316,
+            "hurricane": 48,
+            "tornado": 1
+          }
+        }
+      },
+      "stripped_strict": {
+        "text": {
+          "accuracy": 0.2595,
+          "f1_macro": 0.0824,
+          "n": 1557,
+          "pred_counts": {
+            "earthquake": 571,
+            "flood": 516,
+            "wildfire": 404,
+            "hurricane": 53,
+            "tornado": 13
+          }
+        },
+        "mean": {
+          "accuracy": 0.7771,
+          "f1_macro": 0.1749,
+          "n": 1557,
+          "pred_counts": {
+            "earthquake": 167,
+            "flood": 118,
+            "wildfire": 1210,
+            "hurricane": 60,
+            "tornado": 2
+          }
+        }
+      }
+    }
+  }
+}

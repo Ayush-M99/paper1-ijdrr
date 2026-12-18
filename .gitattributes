@@ -1,0 +1,6 @@
+# keep LF line endings everywhere (bash scripts break with CRLF)
+* text=auto eol=lf
+*.pdf binary
+*.gz binary
+*.jpg binary
+*.png binary

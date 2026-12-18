@@ -1,0 +1,99 @@
+PROJECT_NAME: disaster_classification_v2
+VERSION: 2.0.0
+DESCRIPTION: "MultiDisasterNet v2 \xE2\u20AC\u201D 5-class with ISCRAM 2013 + TAPT"
+DISASTER_CLASSES:
+- earthquake
+- flood
+- wildfire
+- hurricane
+- tornado
+DATA_SOURCES:
+  CRISISMMD_DIR: data/raw/CrisisMMD
+  ACL_ICWSM_DIR: ACL_ICWSM_2018_datasets/ACL_ICWSM_2018_datasets
+  ISCRAM2013_DIR: ACL_ICWSM_2018_datasets/ISCRAM2013/ISCRAM2013_dataset/Joplin_2011_labeled_data
+  INCIDENTS1M_DIR: data/incidents1m/raw
+FUSION_MODEL:
+  STRATEGY: concat
+  BASE_TEXT_MODEL: distilbert-base-uncased
+  NUM_CLASSES: 5
+  PATIENCE: 5
+  TEXT_FEATURE_DIM: 768
+  IMAGE_FEATURE_DIM: 1280
+  FUSION_HIDDEN_DIM: 512
+  DROPOUT: 0.3
+  TEXT_ENCODER_CKPT: null
+  IMAGE_ENCODER_CKPT: null
+  SAVE_SUBPATH: trained/p1v3_loeo_ACL_ICWSM_Nepal_Earthquake_in1k_s42
+  IMAGE_WEIGHTS_SUBPATH: trained/image_classifier_v2/model_weights.pt
+  PHASE1_EPOCHS: 5
+  PHASE1_LR: 0.0005
+  PHASE2_EPOCHS: 10
+  PHASE2_FUSION_LR: 0.0005
+  PHASE2_TEXT_LR: 2.0e-05
+  PHASE2_IMAGE_LR: 0.0001
+  BATCH_SIZE_GPU: 16
+  BATCH_SIZE_CPU: 8
+  WARMUP_RATIO: 0.1
+  WEIGHT_DECAY: 0.01
+  MAX_TEXT_LENGTH: 128
+  EVAL_RESULTS_PATH: models/paper1_v3/loeo/loeo_ACL_ICWSM_Nepal_Earthquake_in1k_s42_standard.json
+TEXT_CLASSIFIER:
+  BASE_MODEL: distilbert-base-uncased
+  TEXT_ENCODER_CKPT: models/domain/distilbert_crisis_tapt
+  NUM_CLASSES: 5
+  LEARNING_RATE: 2.0e-05
+  NUM_EPOCHS: 4
+  WARMUP_RATIO: 0.1
+  WEIGHT_DECAY: 0.01
+  BATCH_SIZE: 16
+  MAX_LENGTH: 128
+  SAVE_PATH: models/trained/text_classifier_v2
+TAPT:
+  BASE_MODEL: distilbert-base-uncased
+  CORPUS_FILE: data/text_ssl/crisis_corpus.txt
+  OUTPUT_DIR: models/domain/distilbert_crisis_tapt
+  NUM_EPOCHS: 5
+  LEARNING_RATE: 5.0e-05
+  BATCH_SIZE: 32
+  MAX_LENGTH: 128
+  MLM_PROBABILITY: 0.15
+  WEIGHT_DECAY: 0.01
+PATHS:
+  DATA_DIR: data
+  RAW_DATA: data/raw
+  PROCESSED_DATA: data/loeo_v3/ACL_ICWSM_Nepal_Earthquake
+  PROCESSED_DATA_V1: data/processed_balanced
+  TEXT_SSL_CORPUS: data/text_ssl/crisis_corpus.txt
+  MODELS_DIR: models
+  DOMAIN_MODELS_DIR: models/domain
+  LOGS_DIR: logs
+  CHECKPOINTS: models/checkpoints
+  RESULTS: results
+PREPROCESSING:
+  TEXT:
+    lowercase: true
+    remove_urls: true
+    remove_mentions: true
+    remove_hashtags: false
+    remove_emojis: false
+    max_length: 128
+    min_length: 5
+  IMAGE:
+    target_size:
+    - 224
+    - 224
+    normalize: true
+    imagenet_mean:
+    - 0.485
+    - 0.456
+    - 0.406
+    imagenet_std:
+    - 0.229
+    - 0.224
+    - 0.225
+SPLITS:
+  TRAIN_RATIO: 0.7
+  VAL_RATIO: 0.1
+  TEST_RATIO: 0.2
+  RANDOM_SEED: 42
+  ISCRAM_TEST_HOLDOUT: 0.2

@@ -1,0 +1,25 @@
+PASS  no duplicate tweet_id in ACL_ICWSM_Nepal_Earthquake  [3867 rows, 3867 ids]
+PASS  no duplicate tweet_id in ACL_ICWSM_Queensland_Floods  [3787 rows, 3787 ids]
+PASS  no test text appears in train/val  [0 overlaps]
+PASS  no test text near-duplicate (cos>=0.8) of train/val  [0 near-dups, max 0.774]
+PASS  no test tweet id in train/val  [0]
+PASS  no test image near-identical (dHash<=4) to a train/val image  [0]
+PASS  no test image byte-identical to a train/val image  [0]
+PASS  Incidents1M has no photo of any CrisisMMD image (md5 / dHash)  [0 overlapping, 0 unhashed (run remove_incidents1m_crisismmd_overlap.py)]
+PASS  all 7 CrisisMMD events present
+PASS  CrisisMMD = 18,082 image records
+PASS  Nepal = 3,867 (train+dev relevant, unique IDs)  [3867]
+PASS  Queensland = 3,787 (train+dev relevant, unique IDs)  [3787]
+PASS  5 classes in every split
+PASS  held-out joplin_tornado_test: overlap with train/val reported  [48/507 texts also in train (report in paper)]
+PASS  held-out nepal_test: overlap with train/val reported  [13/1659 texts also in train (report in paper)]
+PASS  held-out queensland_test: overlap with train/val reported  [596/1625 texts also in train (report in paper)]
+PASS  Incidents1M earthquake: every image is a POSITIVE for its class  [20248 files, 0 not positive]
+PASS  Incidents1M flood: every image is a POSITIVE for its class  [19100 files, 0 not positive]
+PASS  Incidents1M hurricane: every image is a POSITIVE for its class  [10831 files, 0 not positive]
+PASS  Incidents1M tornado: every image is a POSITIVE for its class  [2722 files, 0 not positive]
+PASS  Incidents1M wildfire: every image is a POSITIVE for its class  [30937 files, 0 not positive]
+PASS  clean image build finished (stats.json)  [{'flood': 19267, 'earthquake': 20318, 'wildfire': 31251, 'tornado': 2761, 'hurricane': 11131}]
+PASS  base config is v3
+
+ALL PASS

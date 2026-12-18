@@ -1,0 +1,208 @@
+{
+  "main_test_vs_trainval": {
+    "n_test": 5726,
+    "T1_id_overlap": 0,
+    "T2_exact_text": 0,
+    "T3_cos>=0.9": 0,
+    "T3_cos>=0.8": 0,
+    "T3_top_examples": [
+      [
+        0.774,
+        "BHP donates $1million to QLD flood appeal | Mining Australia: http://t.co/G8bDpXQJ  @Darre"
+      ],
+      [
+        0.767,
+        "First Australian Government Disaster Recovery Payments for Queensland Flood Victims | Prim"
+      ],
+      [
+        0.767,
+        "Flood to inundate thousands of Bundaberg homes (ABC) http://t.co/icAS7jEK #australia"
+      ],
+      [
+        0.765,
+        "Bundaberg residents return to flood loss: QUEENSLAND Police have opened the Burnett Bridge"
+      ],
+      [
+        0.765,
+        "Bundaberg residents return to flood loss: QUEENSLAND Police have opened the Burnett Bridge"
+      ]
+    ]
+  },
+  "heldout_joplin_tornado_test_vs_trainval": {
+    "n_test": 507,
+    "T1_id_overlap": 0,
+    "T2_exact_text": 48,
+    "T3_cos>=0.9": 63,
+    "T3_cos>=0.8": 71,
+    "T3_top_examples": [
+      [
+        1.0,
+        "RT @NBCDFW: Even more -- RT @NBCDFWWeather: Tornado Warning for Cooke Cty.  - Possible tor"
+      ],
+      [
+        1.0,
+        "@TamraBarney Please read and retweet my iReport on CNN.com for missing baby Skyular #Jopli"
+      ],
+      [
+        1.0,
+        "Big tornado hits Oklahoma City at rush hour http://bit.ly/jR9aC1"
+      ],
+      [
+        1.0,
+        "@cnnbrk: Weather spotters report #tornado moving toward Joplin, Missouri, at 45 mph http:/"
+      ],
+      [
+        1.0,
+        "There's reports of a tornado on the ground 2 miles west of Azle.  Rshaede"
+      ]
+    ]
+  },
+  "heldout_nepal_test_vs_trainval": {
+    "n_test": 1659,
+    "T1_id_overlap": 0,
+    "T2_exact_text": 13,
+    "T3_cos>=0.9": 32,
+    "T3_cos>=0.8": 49,
+    "T3_top_examples": [
+      [
+        1.0,
+        "Jockeying for good will: China and India rush to Nepal's aid in wake of quake: BEIJING (AP"
+      ],
+      [
+        1.0,
+        "Extraordinary video of a turkish tourist of #NepalEarthquake #Kathmandu #Nepal  https://t."
+      ],
+      [
+        1.0,
+        "itvnews: Witness to Nepal #earthquake tells itvnews: 'It was terrifying' http://t.co/UWMyn"
+      ],
+      [
+        1.0,
+        "Indian rescue team has transported 47 Nepalese casualities,ferried 230 Nepalese, distribut"
+      ],
+      [
+        1.0,
+        "RT @john: Prayers For Nepal http://t.co/tVwARmkdTG"
+      ]
+    ]
+  },
+  "heldout_queensland_test_vs_trainval": {
+    "n_test": 1625,
+    "T1_id_overlap": 0,
+    "T2_exact_text": 596,
+    "T3_cos>=0.9": 661,
+    "T3_cos>=0.8": 735,
+    "T3_top_examples": [
+      [
+        1.0,
+        "Queensland flood toll rises to six - Herald Sun: Sydney Morning HeraldQueensland flood tol"
+      ],
+      [
+        1.0,
+        "RT @IanBerryMP: Premier Campbell Newman has launched Queensland Flood Appeal 2013 with $1 "
+      ],
+      [
+        1.0,
+        "Queensland flood toll rises to six - Herald Sun: Sydney Morning HeraldQueensland flood tol"
+      ],
+      [
+        1.0,
+        "Queensland flood toll rises to six - Herald Sun: Sydney Morning HeraldQueensland flood tol"
+      ],
+      [
+        1.0,
+        "Holy shit didn't realise how bad the floods were until I saw these photos.. http://t.co/B0"
+      ]
+    ]
+  },
+  "main_images": {
+    "n_test_images": 3589,
+    "I1_md5_overlap": 0,
+    "I2_dhash<=4_overlap": 1
+  },
+  "loeo": {
+    "ACL_ICWSM_Nepal_Earthquake": {
+      "n": 3867,
+      "exact_text": 0,
+      "cos>=0.9": 0,
+      "img_md5": 0,
+      "img_dhash<=4": 0
+    },
+    "ACL_ICWSM_Queensland_Floods": {
+      "n": 3787,
+      "exact_text": 0,
+      "cos>=0.9": 0,
+      "img_md5": 0,
+      "img_dhash<=4": 0
+    },
+    "ISCRAM2013_Joplin_task1_informative": {
+      "n": 1059,
+      "exact_text": 17,
+      "cos>=0.9": 20,
+      "img_md5": 0,
+      "img_dhash<=4": 0
+    },
+    "ISCRAM2013_Joplin_task2_informative": {
+      "n": 965,
+      "exact_text": 13,
+      "cos>=0.9": 13,
+      "img_md5": 0,
+      "img_dhash<=4": 0
+    },
+    "california_wildfires": {
+      "n": 1589,
+      "exact_text": 2,
+      "cos>=0.9": 2,
+      "img_md5": 11,
+      "img_dhash<=4": 29
+    },
+    "hurricane_harvey": {
+      "n": 4434,
+      "exact_text": 6,
+      "cos>=0.9": 8,
+      "img_md5": 52,
+      "img_dhash<=4": 107
+    },
+    "hurricane_irma": {
+      "n": 4504,
+      "exact_text": 7,
+      "cos>=0.9": 10,
+      "img_md5": 42,
+      "img_dhash<=4": 130
+    },
+    "hurricane_maria": {
+      "n": 4556,
+      "exact_text": 3,
+      "cos>=0.9": 6,
+      "img_md5": 29,
+      "img_dhash<=4": 55
+    },
+    "iraq_iran_earthquake": {
+      "n": 597,
+      "exact_text": 0,
+      "cos>=0.9": 0,
+      "img_md5": 12,
+      "img_dhash<=4": 16
+    },
+    "mexico_earthquake": {
+      "n": 1380,
+      "exact_text": 1,
+      "cos>=0.9": 1,
+      "img_md5": 14,
+      "img_dhash<=4": 19
+    },
+    "srilanka_floods": {
+      "n": 1022,
+      "exact_text": 1,
+      "cos>=0.9": 1,
+      "img_md5": 4,
+      "img_dhash<=4": 7
+    }
+  },
+  "incidents1m_vs_crisismmd_test": {
+    "n_inc": 84613,
+    "I3_md5": 0,
+    "I3_dhash<=4": 98
+  },
+  "incidents1m_internal_dup_images": 592
+}

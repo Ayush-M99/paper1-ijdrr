@@ -1,0 +1,5 @@
+Crisis classifiers fall from 99.5% to 75% accuracy once event keywords are removed
+On unseen earthquakes and floods, a fusion classifier collapses toward "hurricane"
+Whole text-only events are misclassified through an image-presence shortcut
+Zero-shot CLIP helps on unseen earthquakes and wildfire but trails on familiar types
+Near-duplicate leakage and five other evaluation pitfalls inflate reported accuracy
